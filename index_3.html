@@ -1,0 +1,2354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elodie Nirennold | Thérapeute intégrative à Levallois-Perret · Ostéo, Hypnose, Coaching</title>
+<meta name="description" content="Thérapeute intégrative à Levallois-Perret et en visio : ostéopathie somato-émotionnelle, hypnose et accompagnement intégratif pour sortir durablement de la sur-adaptation et de la survie relationnelle.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --brun:        #977A5C;
+  --brun-fonce:  #4C320D;
+  --brun-moyen:  #8B572A;
+  --vert:        #8BA288;
+  --vert-sapin:  #243D1F;
+  --rose:        #B69A94;
+  --rose-clair:  #CEA39B;
+  --rose-pale:   #EDD8D4;
+  --rose-vapeur: #F5EDEB;
+  --creme:       #F7F1E8;
+  --creme-fonce: #EDE3D5;
+  --blanc:       #FDFAF6;
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:'Jost', sans-serif;
+  font-weight:300;
+  background:var(--blanc);
+  color:var(--brun-fonce);
+  overflow-x:hidden;
+  max-width:100vw;
+}
+html {
+  overflow-x:hidden;
+}
+
+::-webkit-scrollbar { width:3px; }
+::-webkit-scrollbar-track { background:var(--creme); }
+::-webkit-scrollbar-thumb { background:var(--rose); border-radius:2px; }
+
+/* ─── NAV ─── */
+nav {
+  position:fixed; top:0; left:0; right:0; z-index:200;
+  display:flex; justify-content:space-between; align-items:center;
+  padding:1.1rem 4rem;
+  background:rgba(253,250,246,0.94);
+  backdrop-filter:blur(24px);
+  border-bottom:1px solid rgba(182,154,148,0.14);
+}
+.nav-logo {
+  font-family:'Cormorant Garamond', serif;
+  font-weight:400; font-size:0.95rem;
+  letter-spacing:0.22em; text-transform:uppercase;
+  color:var(--brun-fonce); text-decoration:none;
+  display:flex; align-items:center; gap:0.9rem;
+}
+.nav-logo-coccinelle {
+  width:28px; height:28px;
+  background:url('/mnt/user-data/uploads/IMG_0616.png') center/cover;
+  border-radius:50%;
+  flex-shrink:0;
+  opacity:0.85;
+}
+.nav-links { display:flex; gap:2.8rem; list-style:none; }
+.nav-links a {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.7rem; letter-spacing:0.22em; text-transform:uppercase;
+  color:var(--brun); text-decoration:none; transition:color 0.3s;
+}
+.nav-links a:hover { color:var(--brun-fonce); }
+.nav-cta {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.7rem; letter-spacing:0.18em; text-transform:uppercase;
+  color:var(--blanc); background:var(--vert-sapin);
+  padding:0.65rem 1.5rem; border-radius:50px;
+  text-decoration:none; transition:background 0.35s, transform 0.2s;
+  box-shadow:0 4px 20px rgba(36,61,31,0.16);
+}
+.nav-cta:hover { background:var(--brun-fonce); transform:translateY(-1px); }
+
+/* ─── MENU BURGER MOBILE ─── */
+.burger-btn {
+  display:none;
+  flex-direction:column; justify-content:center; align-items:center;
+  width:36px; height:36px; gap:5px; cursor:pointer;
+  background:none; border:none; padding:0; flex-shrink:0;
+}
+.burger-btn span {
+  display:block; width:20px; height:1.5px;
+  background:#B69A94; border-radius:2px;
+  transition:transform 0.3s, opacity 0.3s;
+}
+.burger-btn.open span:nth-child(1) { transform:translateY(6.5px) rotate(45deg); }
+.burger-btn.open span:nth-child(2) { opacity:0; }
+.burger-btn.open span:nth-child(3) { transform:translateY(-6.5px) rotate(-45deg); }
+
+.mobile-menu {
+  display:none;
+  position:fixed; top:0; left:0; right:0; bottom:0; z-index:300;
+  background:rgba(253,250,246,0.98);
+  backdrop-filter:blur(20px);
+  flex-direction:column; align-items:center; justify-content:center;
+  gap:1.6rem;
+  opacity:0; pointer-events:none;
+  transition:opacity 0.3s;
+}
+.mobile-menu.open { opacity:1; pointer-events:all; }
+.mobile-menu a {
+  font-family:'Cormorant Garamond', serif; font-weight:400;
+  font-size:1.25rem; letter-spacing:0.04em;
+  color:var(--brun-fonce); text-decoration:none;
+  transition:color 0.2s;
+}
+.mobile-menu a:hover { color:var(--rose); }
+.mobile-menu .menu-cta {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.72rem; letter-spacing:0.2em; text-transform:uppercase;
+  color:var(--blanc); background:var(--vert-sapin);
+  padding:0.9rem 2.2rem; border-radius:50px;
+  margin-top:1rem;
+  box-shadow:0 4px 20px rgba(36,61,31,0.16);
+}
+.mobile-menu-close {
+  position:absolute; top:1.4rem; right:1.6rem;
+  background:none; border:none; cursor:pointer;
+  font-size:1.4rem; color:var(--brun); line-height:1;
+}
+.nav-mobile-rdv {
+  display:none;
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.65rem; letter-spacing:0.18em; text-transform:uppercase;
+  color:var(--blanc); background:var(--vert-sapin);
+  padding:0.55rem 1.1rem; border-radius:50px;
+  text-decoration:none; flex-shrink:0;
+  white-space:nowrap;
+}
+
+
+/* ─── HERO ─── */
+.hero-name { font-family:'Cormorant Garamond', serif; font-weight:300; font-size:clamp(3.5rem,7vw,6rem); line-height:0.95; color:var(--brun-fonce); margin-bottom:0.8rem; letter-spacing:-0.02em; }
+.hero-artiste { font-family:'Jost', sans-serif; font-weight:300; font-size:0.65rem; letter-spacing:0.3em; text-transform:uppercase; color:var(--rose); opacity:0.85; margin-bottom:2.5rem; display:flex; align-items:center; gap:0.6rem; }
+.hero {
+  min-height:auto;
+  display:grid; grid-template-columns:50% 50%;
+  position:relative; overflow:hidden;
+}
+.hero::before {
+  content:'';
+  position:absolute; inset:0;
+  background:
+    radial-gradient(ellipse at 40% 60%, rgba(245,237,235,0.9) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 20%, rgba(237,216,212,0.3) 0%, transparent 45%);
+  pointer-events:none; z-index:0;
+}
+.hero-left {
+  display:flex; flex-direction:column; justify-content:center;
+  padding:10rem 4rem 5rem 5rem;
+  position:relative; z-index:2;
+}
+.hero-eyebrow {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.65rem; letter-spacing:0.2em; text-transform:uppercase;
+  color:var(--rose); margin-bottom:2.5rem;
+  display:flex; align-items:center; gap:1.2rem;
+  white-space:normal;
+}
+.hero-eyebrow::before {
+  content:''; display:block; width:32px; height:1px; background:var(--rose); opacity:0.7;
+  flex-shrink:0; margin-top:0.45em;
+}
+
+.hero-tagline {
+  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:300;
+  font-size:clamp(1.55rem, 2.6vw, 2.1rem);
+  line-height:1.35; color:#7A5C3A;
+  margin-bottom:1.4rem; max-width:420px;
+}
+.hero-sub {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.88rem; line-height:2; color:var(--brun);
+  max-width:380px; margin-bottom:0.8rem;
+  letter-spacing:0.02em;
+}
+.hero-actions {
+  display:flex; align-items:center; gap:2rem; flex-wrap:wrap;
+}
+.btn-primary {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.7rem; letter-spacing:0.22em; text-transform:uppercase;
+  color:var(--blanc); background:var(--vert-sapin);
+  padding:1.1rem 2.6rem; border-radius:50px;
+  text-decoration:none; display:inline-block;
+  box-shadow:0 8px 28px rgba(36,61,31,0.18);
+  transition:background 0.35s, transform 0.2s, box-shadow 0.35s;
+}
+.btn-primary:hover {
+  background:var(--brun-fonce); transform:translateY(-2px);
+  box-shadow:0 14px 36px rgba(76,50,13,0.2);
+}
+.btn-ghost {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase;
+  color:var(--brun); text-decoration:none;
+  display:inline-flex; align-items:center; gap:0.7rem;
+  transition:color 0.3s, gap 0.3s;
+  border-bottom:1px solid rgba(182,154,148,0.3);
+  padding-bottom:0.2rem;
+}
+.btn-ghost:hover { color:var(--brun-fonce); gap:1rem; border-color:var(--rose); }
+
+
+
+.hero-right { position:relative; overflow:hidden; }
+.hero-img {
+  width:100%; height:100%; object-fit:cover; object-position:center 15%;
+  filter:none;
+}
+@media(max-width:768px) {
+  .hero-img { object-position:center 10%; }
+}
+.hero-img-overlay {
+  position:absolute; inset:0;
+  background:
+    linear-gradient(to right, var(--blanc) 0%, rgba(253,250,246,0.06) 20%),
+    linear-gradient(to top, rgba(76,50,13,0.08) 0%, transparent 40%);
+}
+
+/* coccinelle flottante hero */
+.hero-coccinelle {
+  position:absolute; bottom:4rem; right:3.5rem;
+  width:110px; height:110px;
+  background:url('https://user-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/2144049/366284_325846.png') center/contain no-repeat;
+  opacity:0.55;
+  animation:float 6s ease-in-out infinite;
+}
+@keyframes float {
+  0%,100% { transform:translateY(0); }
+  50% { transform:translateY(-12px); }
+}
+
+.hero-stat {
+  position:absolute; bottom:3.5rem; right:3rem;
+  background:rgba(253,250,246,0.94); backdrop-filter:blur(16px);
+  border:1px solid rgba(182,154,148,0.18);
+  border-radius:20px; padding:1.6rem 2rem;
+  box-shadow:0 12px 40px rgba(76,50,13,0.08);
+}
+.hero-stat-num {
+  font-family:'Cormorant Garamond', serif; font-weight:300;
+  font-size:3rem; color:var(--brun-fonce); line-height:1; margin-bottom:0.3rem;
+}
+.hero-stat-label {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.63rem; letter-spacing:0.22em; text-transform:uppercase; color:var(--rose);
+}
+
+/* ─── BANDEAU ─── */
+.ticker {
+  background:var(--rose-pale);
+  border-top:1px solid rgba(182,154,148,0.18);
+  border-bottom:1px solid rgba(182,154,148,0.18);
+  padding:1.1rem 0; overflow:hidden;
+}
+.ticker-track {
+  display:flex; gap:0; width:max-content;
+  animation:ticker 35s linear infinite;
+}
+.ticker-item {
+  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:300;
+  font-size:0.95rem; color:var(--rose); letter-spacing:0.08em;
+  white-space:nowrap; padding:0 3.5rem;
+  display:flex; align-items:center; gap:1.5rem;
+}
+.ticker-item::after { content:'◦'; font-style:normal; color:var(--rose-clair); opacity:0.7; }
+.ticker-coccinelle { font-style:normal; display:inline-flex; align-items:center; padding:0 0.3rem; }
+.ticker-coccinelle::after { display:none; }
+@keyframes ticker { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+/* ─── CITATION RESPIRATION ─── */
+.citation {
+  padding:7rem 8rem;
+  display:flex; flex-direction:column; align-items:center;
+  text-align:center; position:relative; overflow:hidden;
+}
+.citation.light { background:var(--blanc); }
+.citation.warm { background:var(--creme); }
+.citation.dark { background:var(--vert-sapin); }
+
+.citation::before {
+  content:'';
+  position:absolute; inset:0;
+  background:radial-gradient(ellipse at 50% 50%, rgba(237,216,212,0.25) 0%, transparent 70%);
+  pointer-events:none;
+}
+.citation.dark::before {
+  background:radial-gradient(ellipse at 50% 50%, rgba(182,154,148,0.1) 0%, transparent 70%);
+}
+
+.citation-mark {
+  font-family:'Cormorant Garamond', serif; font-weight:300;
+  font-size:9rem; line-height:0.5;
+  color:var(--rose-clair); opacity:0.6;
+  margin-bottom:1rem; display:block;
+  font-style:italic; letter-spacing:-0.05em;
+}
+.citation.dark .citation-mark {
+  font-family:'Cormorant Garamond', serif; font-weight:300;
+  font-size:9rem; line-height:0.5;
+  color:var(--rose-clair); opacity:0.6;
+  margin-bottom:1rem; display:block;
+  font-style:italic; letter-spacing:-0.05em;
+}
+
+.citation-text {
+  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:300;
+  font-size:clamp(1.5rem, 2.5vw, 2.2rem);
+  line-height:1.5; max-width:680px;
+  position:relative; z-index:1;
+  margin-bottom:2rem;
+}
+.citation.light .citation-text,
+.citation.warm .citation-text { color:var(--brun-fonce); }
+.citation.dark .citation-text { color:rgba(247,241,232,0.9); }
+
+.citation-author {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.65rem; letter-spacing:0.28em; text-transform:uppercase;
+  position:relative; z-index:1;
+}
+.citation.light .citation-author,
+.citation.warm .citation-author { color:var(--rose); }
+.citation.dark .citation-author { color:var(--rose-clair); opacity:0.7; }
+
+.citation-coccinelle {
+  margin-top:2.5rem; position:relative; z-index:1;
+  width:60px; height:60px; opacity:0.4;
+}
+
+/* ─── SECTION MIROIR ─── */
+.mirror {
+  padding:11rem 8rem;
+  display:grid; grid-template-columns:1fr 1fr; gap:8rem;
+  align-items:center; background:var(--blanc);
+  position:relative;
+}
+.mirror::after {
+  content:'';
+  position:absolute; bottom:-120px; right:-100px;
+  width:450px; height:450px; border-radius:50%;
+  background:radial-gradient(circle, var(--rose-vapeur) 0%, transparent 65%);
+  pointer-events:none;
+}
+.section-label {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.63rem; letter-spacing:0.36em; text-transform:uppercase;
+  color:var(--rose); margin-bottom:2rem;
+  display:flex; align-items:center; gap:1rem;
+}
+.section-label::before {
+  content:''; display:block; width:24px; height:1px; background:var(--rose); opacity:0.6;
+}
+.mirror-title {
+  font-family:'Cormorant Garamond', serif; font-weight:400;
+  font-size:clamp(2.3rem, 3.8vw, 3.6rem); line-height:1.1;
+  color:var(--brun-fonce); margin-bottom:3.5rem;
+  letter-spacing:-0.01em;
+}
+.mirror-title em { color:var(--rose); font-style:italic; font-weight:300; }
+.mirror-subtitle {
+  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:300;
+  font-size:clamp(1.5rem, 2.4vw, 2rem); line-height:1.3;
+  color:#B69A94; margin-bottom:2.8rem; margin-top:-2rem;
+}
+
+.mirror-list { list-style:none; display:flex; flex-direction:column; gap:1.6rem; }
+.mirror-list li {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.88rem; line-height:1.9; color:var(--brun);
+  padding-left:2.2rem; position:relative; letter-spacing:0.01em;
+}
+.mirror-list li::before {
+  content:'';
+  position:absolute; left:0; top:0.82em;
+  width:7px; height:7px; border-radius:50%;
+  background:transparent; border:1.5px solid var(--rose-clair);
+}
+
+.mirror-right { position:relative; }
+.mirror-card {
+  background:var(--creme); border-radius:28px;
+  padding:4rem; position:relative; overflow:hidden;
+  border:1px solid rgba(182,154,148,0.12);
+}
+.mirror-card::before {
+  content:'';
+  position:absolute; top:-50px; right:-50px;
+  width:220px; height:220px; border-radius:50%;
+  background:radial-gradient(circle, var(--rose-pale) 0%, transparent 70%);
+}
+.mirror-card::after {
+  content:'';
+  position:absolute; bottom:-30px; left:-30px;
+  width:140px; height:140px; border-radius:50%;
+  background:radial-gradient(circle, rgba(139,162,136,0.12) 0%, transparent 70%);
+}
+.mirror-quote {
+  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:300;
+  font-size:1.6rem; line-height:1.5; color:var(--brun-fonce);
+  margin-bottom:3rem; position:relative; z-index:1;
+}
+.mirror-quote-mark {
+  font-family:'Cormorant Garamond', serif; font-size:8rem; font-weight:300;
+  color:var(--rose-clair); opacity:0.5; line-height:0.7;
+  display:block; margin-bottom:0.6rem;
+  font-style:italic; letter-spacing:-0.05em;
+}
+.mirror-cta {
+  background:var(--vert-sapin); border-radius:18px;
+  padding:2.2rem 2.4rem;
+  display:flex; flex-direction:column; gap:1.2rem; position:relative; z-index:1;
+}
+.mirror-cta p {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.83rem; line-height:1.85; color:rgba(247,241,232,0.8);
+  letter-spacing:0.01em;
+}
+.mirror-cta a {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.68rem; letter-spacing:0.22em; text-transform:uppercase;
+  color:var(--rose-pale); text-decoration:none;
+  display:inline-flex; align-items:center; gap:0.6rem;
+  transition:gap 0.3s;
+}
+.mirror-cta a::after { content:'→'; }
+.mirror-cta a:hover { gap:1rem; }
+
+/* ─── PORTES D'ENTRÉE ─── */
+.portes {
+  padding:11rem 8rem;
+  background:linear-gradient(150deg, var(--creme-fonce) 0%, var(--rose-vapeur) 45%, #E8EDE4 100%);
+  position:relative; overflow:hidden;
+}
+.portes::before {
+  content:'';
+  position:absolute; top:-80px; left:-60px;
+  width:350px; height:350px; border-radius:50%;
+  background:radial-gradient(circle, rgba(139,162,136,0.12) 0%, transparent 65%);
+  pointer-events:none;
+}
+.portes-header { text-align:center; margin-bottom:5rem; }
+.portes-header .section-label { justify-content:center; color:var(--vert); }
+.portes-header .section-label::before { display:none; }
+.portes-header .section-label::after {
+  content:''; flex:1; height:1px; background:rgba(139,162,136,0.3);
+  display:block;
+}
+.portes-header .section-label { display:flex; align-items:center; justify-content:center; gap:10px; }
+.portes-header .section-label::before {
+  content:''; flex:1; height:1px; background:rgba(139,162,136,0.3); display:block;
+}
+.portes-title {
+  font-family:'Cormorant Garamond', serif; font-weight:400;
+  font-size:clamp(2.2rem, 3.5vw, 3.2rem);
+  color:var(--brun-fonce); line-height:1.15; margin-bottom:1.2rem;
+  letter-spacing:-0.01em;
+}
+.portes-sub {
+  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:300;
+  font-size:1.1rem; line-height:1.9; color:var(--brun);
+  max-width:460px; margin:0 auto;
+}
+.portes-grid {
+  display:grid; grid-template-columns:repeat(3,1fr); gap:1.6rem;
+  align-items:stretch;
+}
+.porte-card {
+  background:rgba(253,250,246,0.88);
+  border-radius:22px;
+  padding:3.5rem 2.8rem;
+  border:1px solid rgba(182,154,148,0.18);
+  transition:transform 0.45s ease, box-shadow 0.45s ease;
+  position:relative; overflow:hidden;
+  display:flex; flex-direction:column;
+  text-decoration:none; color:inherit;
+  min-height:320px;
+}
+.porte-card::before {
+  content:'';
+  position:absolute; top:0; left:0; right:0; height:2px;
+  background:linear-gradient(to right, #8BA288, #243D1F);
+}
+.porte-card::after {
+  content:'';
+  position:absolute; bottom:-30px; right:-30px;
+  width:120px; height:120px; border-radius:50%;
+  background:radial-gradient(circle, rgba(139,162,136,0.1) 0%, transparent 70%);
+  pointer-events:none;
+}
+.porte-card:hover {
+  transform:translateY(-8px);
+  box-shadow:0 20px 60px rgba(36,61,31,0.12);
+}
+.porte-lettre {
+  font-family:'Cormorant Garamond', serif; font-weight:300;
+  font-size:5rem; line-height:0.9; letter-spacing:-0.01em;
+  color:var(--rose-clair);
+  margin-bottom:1.6rem; display:block;
+}
+.porte-dim {
+  font-family:'Jost', sans-serif; font-weight:300; font-size:0.62rem;
+  letter-spacing:0.3em; text-transform:uppercase; color:var(--rose);
+  margin:-0.6rem 0 1.4rem; display:block;
+}
+.porte-phrase {
+  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:400;
+  font-size:1.25rem; line-height:1.5; color:var(--brun-fonce);
+  margin-bottom:1.2rem; flex:1;
+}
+.porte-desc {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.8rem; line-height:1.85; color:var(--brun);
+  margin-bottom:1.8rem; letter-spacing:0.01em;
+}
+.porte-tag {
+  display:inline-flex; align-items:center; gap:0.5rem;
+  border:1px solid rgba(36,61,31,0.25); border-radius:50px;
+  padding:0.4rem 1rem;
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.62rem; letter-spacing:0.18em; text-transform:uppercase;
+  color:var(--vert-sapin);
+  background:rgba(36,61,31,0.04);
+  align-self:flex-start;
+  transition:background 0.35s, color 0.35s;
+}
+.porte-tag::before {
+  content:''; width:5px; height:5px; border-radius:50%;
+  background:var(--vert); flex-shrink:0;
+}
+.porte-card:hover .porte-tag {
+  background:var(--vert-sapin); color:var(--rose-pale);
+}
+.porte-card:hover .porte-tag::before { background:var(--rose-clair); }
+@media(max-width:1100px) {
+  .portes { padding:6rem 2rem; }
+  .portes-grid { grid-template-columns:1fr; gap:1.2rem; }
+}
+
+/* ─── S'ÉLOIGNER / ALLER VERS ─── */
+.direction {
+  padding:11rem 8rem;
+  background:var(--blanc);
+  position:relative; overflow:hidden;
+}
+.direction-header { text-align:center; margin-bottom:6rem; }
+.direction-header .section-label { justify-content:center; }
+.direction-header .section-label::before { display:none; }
+.direction-title {
+  font-family:'Cormorant Garamond', serif; font-weight:400;
+  font-size:clamp(2.2rem, 3.5vw, 3.2rem); line-height:1.2;
+  color:var(--brun-fonce); letter-spacing:-0.01em;
+}
+.direction-title em { font-style:italic; color:var(--rose); }
+
+.direction-grid {
+  display:grid; grid-template-columns:1fr auto 1fr; gap:0;
+  max-width:980px; margin:0 auto; align-items:stretch;
+}
+.direction-col {
+  border-radius:28px;
+  padding:4rem 3.5rem;
+  position:relative; overflow:hidden;
+}
+.direction-col.eloigner {
+  background:var(--creme);
+  border:1px solid rgba(182,154,148,0.15);
+  border-top:2px solid var(--rose-clair);
+  border-radius:28px 0 0 28px;
+}
+.direction-col.vers {
+  background:var(--vert-sapin);
+  border-radius:0 28px 28px 0;
+}
+
+.direction-sep {
+  display:flex; align-items:center; justify-content:center;
+  width:60px;
+  background:linear-gradient(to right, var(--creme), var(--vert-sapin));
+  position:relative; z-index:2;
+}
+.direction-sep-inner {
+  width:48px; height:48px; border-radius:50%;
+  background:var(--blanc); border:1.5px solid rgba(182,154,148,0.3);
+  display:flex; align-items:center; justify-content:center;
+  font-family:'Cormorant Garamond', serif; font-size:1.4rem; color:#B8928B;
+  box-shadow:0 4px 16px rgba(76,50,13,0.08);
+  flex-shrink:0;
+}
+
+.direction-col-label {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.63rem; letter-spacing:0.32em; text-transform:uppercase;
+  margin-bottom:2.5rem; display:flex; align-items:center; gap:0.8rem;
+}
+.direction-col.eloigner .direction-col-label { color:var(--rose); }
+.direction-col.vers .direction-col-label { color:var(--rose-clair); opacity:0.8; }
+.direction-col-label::before {
+  content:''; display:block; width:18px; height:1px;
+}
+.direction-col.eloigner .direction-col-label::before { background:var(--rose); opacity:0.6; }
+.direction-col.vers .direction-col-label::before { background:var(--rose-clair); opacity:0.5; }
+
+.direction-list { list-style:none; display:flex; flex-direction:column; gap:1.3rem; }
+.direction-list li {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.85rem; line-height:1.8;
+  padding-left:1.8rem; position:relative; letter-spacing:0.01em;
+}
+.direction-col.eloigner .direction-list li { color:var(--brun); }
+.direction-col.vers .direction-list li { color:rgba(247,241,232,0.82); }
+.direction-list li::before {
+  content:'';
+  position:absolute; left:0; top:0.74em;
+  width:6px; height:6px; border-radius:50%;
+}
+.direction-col.eloigner .direction-list li::before {
+  background:transparent; border:1.5px solid var(--rose-clair);
+}
+.direction-col.vers .direction-list li::before {
+  background:rgba(206,163,155,0.35); border:1.5px solid rgba(206,163,155,0.5);
+}
+
+
+/* ─── DOUTES / OBJECTIONS ─── */
+.doutes { padding:10rem 8rem; background:var(--blanc); position:relative; overflow:hidden; }
+.doutes::before {
+  content:''; position:absolute; top:-100px; right:-100px;
+  width:420px; height:420px; border-radius:50%;
+  background:radial-gradient(circle, var(--rose-vapeur) 0%, transparent 65%);
+  pointer-events:none;
+}
+.doutes-header { text-align:center; margin-bottom:5rem; position:relative; z-index:1; }
+.doutes-header .section-label { justify-content:center; }
+.doutes-header .section-label::before { display:none; }
+.doutes-title {
+  font-family:'Cormorant Garamond', serif; font-weight:400;
+  font-size:clamp(2.2rem, 3.5vw, 3.2rem); line-height:1.2;
+  color:var(--brun-fonce); margin-bottom:1.4rem; letter-spacing:-0.01em;
+}
+.doutes-sub {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.86rem; line-height:2; color:var(--brun);
+  max-width:520px; margin:0 auto; letter-spacing:0.02em;
+}
+.doutes-grid {
+  display:grid; grid-template-columns:repeat(2,1fr); gap:1.8rem;
+  max-width:1100px; margin:0 auto; position:relative; z-index:1;
+}
+.doute-card {
+  background:var(--creme); border-radius:24px; padding:3rem 2.8rem;
+  border:1px solid rgba(182,154,148,0.12);
+}
+.doute-voix {
+  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:500;
+  font-size:1.35rem; line-height:1.35; color:#B8928B; margin-bottom:1.3rem;
+}
+.doute-reponse {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.84rem; line-height:1.95; color:var(--brun); letter-spacing:0.01em;
+}
+.doute-card.cle {
+  grid-column:1 / -1; background:var(--vert-sapin);
+  display:grid; grid-template-columns:1fr 1.6fr; gap:3.5rem; align-items:start;
+  padding:3.8rem 4rem;
+}
+.doute-card.cle .doute-voix { color:#CEA39B; font-size:1.7rem; margin-bottom:0; }
+.doute-card.cle .doute-reponse { color:rgba(247,241,232,0.78); margin-bottom:1rem; }
+.doute-card.cle .doute-lien {
+  display:inline-block; margin-top:0.8rem;
+  font-family:'Jost', sans-serif; font-weight:300; font-size:0.68rem;
+  letter-spacing:0.18em; text-transform:uppercase; text-decoration:none;
+  color:var(--creme); border-bottom:1px solid #CEA39B; padding-bottom:0.25rem;
+}
+@media(max-width:1100px) {
+  .doutes { padding:6rem 2rem; }
+  .doutes-grid { grid-template-columns:1fr; gap:1.4rem; }
+  .doute-card { padding:2.4rem 1.8rem; }
+  .doute-card.cle { grid-template-columns:1fr; gap:1.4rem; padding:2.8rem 1.8rem; }
+}
+
+
+/* ─── ESPOIR ─── */
+.espoir {
+  padding:9rem 8rem; text-align:center; position:relative; overflow:hidden;
+  background:linear-gradient(160deg, #F7F1E8 0%, rgba(206,163,155,0.28) 50%, rgba(139,162,136,0.22) 100%);
+}
+.espoir-cocci { width:46px; height:46px; opacity:1; margin:0 auto 2rem; display:block; }
+.espoir-title {
+  font-family:'Cormorant Garamond', serif; font-weight:400;
+  font-size:clamp(2.2rem, 3.5vw, 3.2rem); line-height:1.2;
+  color:var(--brun-fonce); margin-bottom:3rem;
+}
+.espoir-lignes { max-width:620px; margin:0 auto; }
+.espoir-lignes p {
+  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:300;
+  font-size:clamp(1.25rem, 1.8vw, 1.5rem); line-height:1.5; color:var(--brun);
+  margin-bottom:1.1rem;
+}
+.espoir-fin {
+  font-family:'Jost', sans-serif; font-weight:300; font-size:0.9rem; line-height:1.9;
+  color:var(--brun-fonce); max-width:520px; margin:2.8rem auto 0; letter-spacing:0.02em;
+}
+@media(max-width:1100px) { .espoir { padding:6rem 2rem; } }
+
+/* ─── APPROCHE ─── */
+.approach {
+  padding:11rem 8rem;
+  background:var(--creme);
+  position:relative; overflow:hidden;
+}
+.approach::before {
+  content:'';
+  position:absolute; bottom:-80px; left:-80px;
+  width:380px; height:380px; border-radius:50%;
+  background:radial-gradient(circle, var(--rose-vapeur) 0%, transparent 65%);
+  pointer-events:none;
+}
+.approach-header { text-align:center; margin-bottom:3.5rem; }
+.approach-header .section-label { justify-content:center; }
+.approach-header .section-label::before { display:none; }
+.approach-title {
+  font-family:'Cormorant Garamond', serif; font-weight:400;
+  font-size:clamp(2.2rem, 3.5vw, 3.2rem);
+  color:var(--brun-fonce); margin-bottom:1.4rem; letter-spacing:-0.01em;
+  line-height:1.2;
+}
+.approach-sub {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.86rem; line-height:2; color:var(--brun);
+  max-width:460px; margin:0 auto; letter-spacing:0.02em;
+}
+
+.approach-grid {
+  display:grid; grid-template-columns:repeat(3,1fr); gap:1.8rem;
+}
+.approach-card {
+  background:var(--blanc); border-radius:24px;
+  padding:3.5rem 2.8rem;
+  border:1px solid rgba(182,154,148,0.1);
+  transition:transform 0.5s ease, box-shadow 0.5s ease;
+  position:relative; overflow:hidden;
+}
+.approach-card::after {
+  content:''; position:absolute; inset:0; border-radius:24px;
+  background:radial-gradient(circle at 85% 15%, var(--rose-vapeur) 0%, transparent 55%);
+  opacity:0; transition:opacity 0.5s;
+}
+.approach-card:hover {
+  transform:translateY(-10px);
+  box-shadow:0 24px 70px rgba(76,50,13,0.08);
+}
+.approach-card:hover::after { opacity:1; }
+.approach-icon {
+  width:42px; height:42px; border-radius:50%;
+  background:var(--rose-pale); display:flex; align-items:center; justify-content:center;
+  margin-bottom:2rem; font-size:1.1rem; position:relative; z-index:1;
+  border:1px solid rgba(182,154,148,0.2);
+}
+.approach-card-title {
+  font-family:'Cormorant Garamond', serif; font-weight:500;
+  font-size:1.3rem; color:var(--brun-fonce);
+  margin-bottom:1.2rem; position:relative; z-index:1; line-height:1.3;
+}
+.approach-card-text {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.82rem; line-height:1.95; color:var(--brun);
+  position:relative; z-index:1; letter-spacing:0.01em;
+}
+/* phrase signature dans la carte */
+.approach-card-signature {
+  margin-top:1.8rem; padding-top:1.8rem;
+  border-top:1px solid rgba(182,154,148,0.18);
+  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:300;
+  font-size:0.95rem; line-height:1.6; color:var(--rose);
+  position:relative; z-index:1;
+}
+
+/* ─── QUIZ ─── */
+.quiz {
+  padding:11rem 8rem;
+  background:var(--blanc);
+  display:grid; grid-template-columns:1fr 1.1fr; gap:8rem;
+  align-items:center; position:relative; overflow:hidden;
+}
+.quiz::after {
+  content:'';
+  position:absolute; top:-60px; right:-60px;
+  width:320px; height:320px; border-radius:50%;
+  background:radial-gradient(circle, var(--rose-vapeur) 0%, transparent 70%);
+  pointer-events:none;
+}
+.quiz-visual { position:relative; }
+.quiz-card { position:relative;
+  background:var(--creme); border-radius:28px;
+  padding:4.5rem 4rem;
+  box-shadow:0 20px 70px rgba(76,50,13,0.06);
+  border:1px solid rgba(182,154,148,0.15);
+  position:relative; overflow:hidden;
+}
+.quiz-card::before {
+  content:'';
+  position:absolute; top:0; right:0;
+  width:180px; height:180px;
+  background:radial-gradient(circle at top right, var(--rose-pale) 0%, transparent 65%);
+  border-radius:0 28px 0 100%;
+}
+.quiz-emoji { font-size:3.2rem; display:block; margin-bottom:1.8rem; }
+.quiz-card-title {
+  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:300;
+  font-size:1.7rem; line-height:1.35; color:var(--brun-fonce); margin-bottom:1.8rem;
+}
+.quiz-tag {
+  display:inline-flex; align-items:center; gap:0.5rem;
+  border:1px solid rgba(182,154,148,0.3); border-radius:50px; padding:0.4rem 1.1rem;
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.65rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--rose);
+}
+.quiz-title {
+  font-family:'Cormorant Garamond', serif; font-weight:400;
+  font-size:clamp(2rem, 3vw, 2.8rem); line-height:1.2;
+  color:var(--brun-fonce); margin-bottom:1.8rem; letter-spacing:-0.01em;
+}
+.quiz-desc {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.86rem; line-height:2; color:var(--brun);
+  margin-bottom:3rem; letter-spacing:0.01em;
+}
+.quiz-points { list-style:none; display:flex; flex-direction:column; gap:1.2rem; margin-bottom:3rem; }
+.quiz-points li {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.83rem; line-height:1.75; color:var(--brun);
+  display:flex; align-items:flex-start; gap:1rem; letter-spacing:0.01em;
+}
+.quiz-points li::before {
+  content:''; flex-shrink:0;
+  width:6px; height:6px; border-radius:50%;
+  background:transparent; border:1.5px solid var(--rose-clair); margin-top:0.56em;
+}
+
+/* ─── TÉMOIGNAGES ─── */
+.testimonials {
+  padding:11rem 8rem;
+  background:var(--blanc);
+  position:relative; overflow:hidden;
+}
+.testimonials::before {
+  content:'';
+  position:absolute; top:-120px; right:-120px;
+  width:550px; height:550px; border-radius:50%;
+  background:radial-gradient(circle, var(--rose-vapeur) 0%, transparent 65%);
+  pointer-events:none;
+}
+.testimonials .section-label { color:var(--rose); opacity:1; }
+.testimonials .section-label::before { background:var(--rose); }
+.testimonials-title {
+  font-family:'Cormorant Garamond', serif; font-weight:300;
+  font-size:clamp(2.2rem, 3.5vw, 3.2rem); color:var(--brun-fonce);
+  margin-bottom:6rem; line-height:1.15; letter-spacing:-0.01em;
+}
+.testimonials-grid {
+  display:grid; grid-template-columns:repeat(3,1fr); gap:1.8rem;
+}
+.testimonial-card {
+  background:rgba(253,250,246,0.04);
+  border:1px solid rgba(253,250,246,0.08);
+  border-radius:22px; padding:3rem;
+  transition:background 0.4s, transform 0.4s;
+  position:relative; overflow:hidden;
+}
+.testimonial-card::before {
+  content:'\201C';
+  font-family:'Cormorant Garamond', serif; font-size:7rem; font-weight:300;
+  color:var(--rose-clair); opacity:0.35;
+  position:absolute; top:-0.5rem; left:1.2rem; line-height:1;
+  font-style:italic;
+}
+.testimonial-card:hover {
+  background:rgba(253,250,246,0.08); transform:translateY(-5px);
+}
+.testimonial-text {
+  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:300;
+  font-size:1.05rem; line-height:1.8; color:var(--creme);
+  opacity:0.88; margin-bottom:2.2rem; position:relative; z-index:1;
+}
+.testimonial-author {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.63rem; letter-spacing:0.24em; text-transform:uppercase;
+  color:var(--rose-clair); opacity:0.6;
+}
+.placeholder {
+  display:inline-block; background:rgba(255,120,100,0.12);
+  border:1px dashed rgba(255,120,100,0.35); border-radius:50px;
+  color:#c0392b; font-family:'Jost', sans-serif; font-style:normal;
+  font-size:0.62rem; letter-spacing:0.1em; padding:0.15em 0.6em;
+  vertical-align:middle; margin-left:0.4em;
+}
+
+/* ─── CONTACT ─── */
+.contact {
+  padding:5rem 8rem;
+  background:var(--blanc);
+  display:grid; grid-template-columns:1fr 1fr; gap:8rem;
+  align-items:start; position:relative; overflow:hidden;
+}
+.contact::before {
+  content:'';
+  position:absolute; bottom:-100px; left:-80px;
+  width:420px; height:420px; border-radius:50%;
+  background:radial-gradient(circle, var(--rose-vapeur) 0%, transparent 65%);
+  pointer-events:none;
+}
+.contact-title {
+  font-family:'Cormorant Garamond', serif; font-weight:400;
+  font-size:clamp(2.2rem, 3.5vw, 3.2rem); line-height:1.15;
+  color:var(--brun-fonce); margin-bottom:1.6rem; letter-spacing:-0.01em;
+}
+.contact-title em { color:var(--rose); font-style:italic; font-weight:300; }
+.contact-desc {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.86rem; line-height:2; color:var(--brun);
+  margin-bottom:3.5rem; letter-spacing:0.01em;
+}
+.contact-infos { display:flex; flex-direction:column; gap:1.2rem; }
+.contact-info {
+  display:flex; align-items:flex-start; gap:1.2rem;
+  padding:1.2rem 1.5rem; border-radius:16px;
+  background:var(--creme); border:1px solid rgba(182,154,148,0.14);
+}
+.contact-info-icon {
+  width:34px; height:34px; border-radius:50%;
+  background:var(--rose-pale); display:flex; align-items:center; justify-content:center;
+  font-size:0.85rem; flex-shrink:0;
+  border:1px solid rgba(182,154,148,0.18);
+}
+.contact-info-label {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.62rem; letter-spacing:0.24em; text-transform:uppercase;
+  color:var(--rose); margin-bottom:0.3rem; display:block;
+}
+.contact-info-value {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.83rem; line-height:1.6; color:var(--brun-fonce);
+}
+
+
+.contact-cards { display:flex; flex-direction:column; gap:1.2rem; }
+.contact-card {
+  background:var(--creme); border-radius:22px;
+  padding:2.5rem 2.8rem;
+  border:1px solid rgba(182,154,148,0.14);
+  transition:border-color 0.4s, transform 0.4s, box-shadow 0.4s;
+  text-decoration:none; display:block;
+}
+.contact-card:hover {
+  border-color:rgba(182,154,148,0.3); transform:translateY(-4px);
+  box-shadow:0 16px 50px rgba(76,50,13,0.06);
+}
+.contact-card h3 {
+  font-family:'Cormorant Garamond', serif; font-weight:500;
+  font-size:1.2rem; color:var(--brun-fonce); margin-bottom:0.8rem; line-height:1.3;
+}
+.contact-card p {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.81rem; line-height:1.8; color:var(--brun); margin-bottom:1.4rem;
+  letter-spacing:0.01em;
+}
+.contact-card-link {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.65rem; letter-spacing:0.2em; text-transform:uppercase;
+  color:var(--vert-sapin); display:inline-flex; align-items:center; gap:0.5rem;
+  transition:gap 0.3s;
+}
+.contact-card-link::after { content:'→'; }
+.contact-card:hover .contact-card-link { gap:0.8rem; }
+
+
+/* ─── INSTAGRAM ─── */
+.instagram-section {
+  padding:5rem 8rem;
+  background:var(--blanc);
+  position:relative; overflow:hidden;
+}
+.instagram-section::before {
+  content:'';
+  position:absolute; bottom:-80px; right:-80px;
+  width:350px; height:350px; border-radius:50%;
+  background:radial-gradient(circle, var(--rose-vapeur) 0%, transparent 65%);
+  pointer-events:none;
+}
+.instagram-inner { max-width:1100px; margin:0 auto; }
+.instagram-header { text-align:center; margin-bottom:4rem; }
+.instagram-title-row {
+  display:flex; align-items:center; justify-content:center;
+  gap:1rem; margin-bottom:1rem;
+}
+.ig-svg { width:28px; height:28px; flex-shrink:0; }
+.instagram-title {
+  font-family:'Cormorant Garamond',serif; font-weight:400;
+  font-size:clamp(2rem,3.5vw,3rem); color:var(--brun-fonce);
+  letter-spacing:-0.01em; line-height:1;
+}
+.instagram-tagline {
+  font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:300;
+  font-size:1.05rem; color:var(--rose); letter-spacing:0.06em;
+  margin-bottom:0.8rem;
+}
+.instagram-handle {
+  font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:300;
+  font-size:1rem; letter-spacing:0.06em;
+  color:var(--brun); opacity:0.65; text-decoration:none;
+  transition:opacity 0.3s;
+}
+.instagram-handle:hover { opacity:1; }
+.ig-grid {
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:8px; margin-bottom:3rem;
+}
+.ig-cell {
+  position:relative; overflow:hidden; border-radius:10px;
+  background:var(--rose-pale); cursor:pointer;
+  aspect-ratio:4/5; display:block;
+}
+.ig-tall { aspect-ratio:unset; grid-row:span 2; }
+.ig-cell img {
+  width:100%; height:100%; object-fit:cover; object-position:center top;
+  display:block; transition:transform 0.5s cubic-bezier(0.25,0.46,0.45,0.94);
+}
+.ig-cell:hover img { transform:scale(1.05); }
+.ig-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(170deg, rgba(36,61,31,0) 40%, rgba(36,61,31,0.55) 100%);
+  opacity:0; transition:opacity 0.3s;
+  display:flex; align-items:flex-end; padding:1rem;
+}
+.ig-cell:hover .ig-overlay { opacity:1; }
+.ig-overlay span {
+  font-family:'Jost',sans-serif; font-weight:300;
+  font-size:0.65rem; letter-spacing:0.2em; text-transform:uppercase;
+  color:rgba(255,255,255,0.9);
+}
+.ig-cta { text-align:center; }
+@media(max-width:1100px) {
+  .instagram-section { padding:6rem 2rem; }
+  .ig-grid { grid-template-columns:repeat(3,1fr); }
+  .ig-tall { aspect-ratio:4/5; grid-row:span 1; }
+}
+@media(max-width:580px) {
+  .ig-grid { grid-template-columns:repeat(2,1fr); }
+}
+
+/* ─── FOOTER ─── */
+footer {
+  background:var(--creme-fonce);
+  position:relative; overflow:hidden;
+}
+footer::before {
+  content:'';
+  position:absolute; top:-80px; right:-80px;
+  width:300px; height:300px; border-radius:50%;
+  background:radial-gradient(circle, rgba(182,154,148,0.12) 0%, transparent 70%);
+  pointer-events:none;
+}
+.footer-inner {
+  max-width:1400px; margin:0 auto;
+  padding:3.5rem 8rem 2.5rem;
+  position:relative; z-index:1;
+}
+.footer-top {
+  display:grid; grid-template-columns:1fr 2fr;
+  gap:6rem; padding-bottom:4rem;
+  border-bottom:1px solid rgba(182,154,148,0.2);
+  margin-bottom:2.5rem;
+}
+.footer-brand { display:flex; flex-direction:column; gap:0.8rem; }
+.footer-name {
+  font-family:'Cormorant Garamond', serif; font-weight:400;
+  font-size:1.6rem; letter-spacing:0.06em;
+  color:var(--brun-fonce); line-height:1.1;
+}
+.footer-tagline {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.65rem; letter-spacing:0.22em; text-transform:uppercase;
+  color:var(--rose); opacity:0.8;
+}
+.footer-nav { display:grid; grid-template-columns:repeat(3,1fr); gap:3rem; }
+.footer-col { display:flex; flex-direction:column; gap:1.2rem; }
+.footer-col-title {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.6rem; letter-spacing:0.3em; text-transform:uppercase;
+  color:var(--brun-fonce); opacity:0.45;
+  padding-bottom:0.8rem;
+  border-bottom:1px solid rgba(182,154,148,0.18);
+}
+.footer-col ul { list-style:none; display:flex; flex-direction:column; gap:0.7rem; }
+.footer-col ul li a {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.78rem; letter-spacing:0.06em;
+  color:var(--brun); text-decoration:none; opacity:0.7;
+  transition:opacity 0.3s, color 0.3s;
+}
+.footer-col ul li a:hover { opacity:1; color:var(--brun-fonce); }
+.footer-bottom {
+  display:flex; justify-content:space-between; align-items:center;
+  flex-wrap:wrap; gap:1.2rem;
+}
+.footer-copy {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.78rem; letter-spacing:0.08em;
+  color:var(--brun); opacity:0.55;
+}
+.footer-legal { display:flex; align-items:center; gap:0.8rem; }
+.footer-legal a {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.78rem; letter-spacing:0.06em;
+  color:var(--brun); opacity:0.65; text-decoration:none;
+  transition:opacity 0.3s;
+}
+.footer-legal a:hover { opacity:0.9; }
+.footer-sep { color:var(--rose); opacity:0.6; font-size:0.78rem; }
+.footer-links { display:none; }
+
+
+
+
+/* ─── CITATIONS CAROUSEL ─── */
+.citations-section {
+  padding:8rem 8rem;
+  background:var(--creme);
+  position:relative; overflow:hidden;
+}
+.citations-section::before {
+  content:'';
+  position:absolute; top:-80px; left:-80px;
+  width:380px; height:380px; border-radius:50%;
+  background:radial-gradient(circle, var(--rose-vapeur) 0%, transparent 65%);
+  pointer-events:none;
+}
+.citations-carousel-outer { overflow:hidden; }
+.citations-track {
+  display:flex; gap:1.5rem;
+  transition:transform 0.65s cubic-bezier(0.4,0,0.2,1);
+  will-change:transform;
+}
+.citation-slide::before {
+  content: '\201C';
+  font-family:'Cormorant Garamond', serif;
+  font-size:7rem; line-height:0.8;
+  color:var(--rose-clair); opacity:0.5;
+  position:absolute; top:1.8rem; left:2.5rem;
+  font-style:normal; font-weight:300;
+  pointer-events:none; display:block;
+}
+.citation-slide {
+  flex:0 0 calc(50% - 0.75rem);
+  min-width:280px;
+  background:var(--blanc);
+  border-radius:24px; padding:3.5rem 3.5rem 3.5rem;
+  border:1px solid rgba(182,154,148,0.12);
+  position:relative; overflow:hidden;
+  transition:transform 0.4s ease, box-shadow 0.4s;
+}
+.citation-slide:hover {
+  transform:translateY(-4px);
+  box-shadow:0 16px 50px rgba(76,50,13,0.07);
+}
+.citation-slide.dark {
+  background:var(--vert-sapin);
+  border-color:transparent;
+}
+.citation-slide-text {
+  font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:300;
+  font-size:clamp(1.1rem,1.6vw,1.4rem); line-height:1.65;
+  margin-top:2.5rem; margin-bottom:2rem; position:relative; z-index:1;
+}
+.citation-slide:not(.dark) .citation-slide-text { color:var(--brun-fonce); }
+.citation-slide.dark .citation-slide-text { color:rgba(247,241,232,0.9); }
+.citation-slide-author {
+  font-family:'Jost',sans-serif; font-weight:300;
+  font-size:0.62rem; letter-spacing:0.28em; text-transform:uppercase;
+  display:flex; align-items:center; gap:0.8rem;
+  position:relative; z-index:1;
+}
+.citation-slide:not(.dark) .citation-slide-author { color:var(--rose); }
+.citation-slide.dark .citation-slide-author { color:var(--rose-clair); opacity:0.7; }
+.citation-slide-author::before {
+  content:''; display:block; width:18px; height:1px; flex-shrink:0;
+}
+.citation-slide:not(.dark) .citation-slide-author::before { background:var(--rose); opacity:0.5; }
+.citation-slide.dark .citation-slide-author::before { background:var(--rose-clair); opacity:0.4; }
+.citations-nav {
+  display:flex; align-items:center; justify-content:center;
+  gap:1.5rem; margin-top:2.5rem;
+}
+.citations-nav-btn {
+  width:42px; height:42px; border-radius:50%;
+  border:1.5px solid rgba(182,154,148,0.3);
+  background:transparent; color:var(--brun);
+  cursor:pointer; display:flex; align-items:center; justify-content:center;
+  transition:all 0.25s ease;
+}
+.citations-nav-btn:hover { border-color:var(--rose); color:var(--rose); }
+.citations-nav-btn svg { width:16px; height:16px; }
+.citations-nav-dots { display:flex; gap:7px; align-items:center; }
+.c-dot {
+  width:5px; height:5px; border-radius:50%;
+  background:rgba(182,154,148,0.3); transition:all 0.3s ease; cursor:pointer;
+}
+.c-dot.active { width:20px; border-radius:3px; background:var(--rose); }
+@media(max-width:1100px) {
+  .citations-section { padding:5rem 2rem; }
+  .citation-slide { flex:0 0 100%; }
+}
+
+
+.hero-badges {
+  display:flex; gap:0.8rem; margin-top:4rem; flex-wrap:wrap;
+}
+.badge {
+  display:inline-flex; align-items:center; gap:0.5rem;
+  background:transparent; border:1px solid rgba(182,154,148,0.3);
+  border-radius:50px; padding:0.4rem 1rem;
+  font-family:'Jost',sans-serif; font-weight:300;
+  font-size:0.65rem; letter-spacing:0.16em; text-transform:uppercase;
+  color:var(--brun);
+}
+.badge-dot {
+  width:5px; height:5px; border-radius:50%; background:var(--rose-clair); flex-shrink:0;
+}
+
+/* ─── PILIERS ─── */
+.piliers {
+  padding:8rem 8rem;
+  background:linear-gradient(160deg, var(--creme-fonce) 0%, var(--rose-vapeur) 45%, var(--creme) 100%);
+  position:relative; overflow:hidden;
+}
+.piliers::before {
+  content:'';
+  position:absolute; top:-80px; right:-80px;
+  width:380px; height:380px; border-radius:50%;
+  background:radial-gradient(circle, rgba(182,154,148,0.1) 0%, transparent 65%);
+  pointer-events:none;
+}
+.piliers-header {
+  text-align:center; margin-bottom:5rem;
+}
+.piliers-header .section-label { color:var(--rose); opacity:1; }
+.piliers-header .section-label::before { background:var(--rose); opacity:0.5; }
+.piliers-title {
+  font-family:'Cormorant Garamond', serif; font-weight:300;
+  font-size:clamp(1.6rem, 2.8vw, 2.4rem); line-height:1.3;
+  color:var(--brun-fonce); opacity:0.75; max-width:520px; margin:0 auto;
+  font-style:italic;
+}
+.piliers-grid {
+  display:grid; grid-template-columns:1fr 1fr; gap:2rem;
+  max-width:900px; margin:0 auto;
+}
+.pilier-card {
+  background:rgba(253,250,246,0.85);
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(182,154,148,0.2);
+  border-top:2px solid var(--rose-clair);
+  border-radius:0 0 22px 22px;
+  padding:3.5rem 3.5rem;
+  position:relative; overflow:hidden;
+  transition:background 0.4s;
+}
+.pilier-card:hover { background:rgba(253,250,246,0.09); }
+.pilier-num {
+  font-family:'Cormorant Garamond', serif; font-weight:300;
+  font-size:4rem; line-height:1; color:var(--rose-clair);
+  opacity:0.2; position:absolute; top:1.5rem; right:2rem;
+  font-style:italic;
+}
+.pilier-name {
+  font-family:'Cormorant Garamond', serif; font-weight:400;
+  font-size:1.6rem; color:var(--brun-fonce);
+  margin-bottom:1.5rem; line-height:1.2;
+  position:relative; z-index:1;
+}
+.pilier-desc {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.84rem; line-height:1.95;
+  color:var(--brun);
+  position:relative; z-index:1;
+  margin-bottom:2rem;
+}
+.pilier-signals {
+  list-style:none; display:flex; flex-direction:column; gap:0.7rem;
+  position:relative; z-index:1;
+}
+.pilier-signals li {
+  font-family:'Jost', sans-serif; font-weight:300;
+  font-size:0.8rem; line-height:1.7;
+  color:var(--brun-fonce); opacity:0.6;
+  padding-left:1.4rem; position:relative;
+  font-style:italic;
+}
+.pilier-signals li::before {
+  content:'';
+  position:absolute; left:0; top:0.68em;
+  width:5px; height:5px; border-radius:50%;
+  background:var(--rose-clair); opacity:0.4;
+}
+@media(max-width:1100px) {
+  .piliers { padding:6rem 2rem; }
+  .piliers-grid { grid-template-columns:1fr; }
+  .pilier-card { padding:3rem 2rem 3rem; }
+  .pilier-num { top:1.2rem; right:1.5rem; font-size:3rem; }
+  .pilier-name { padding-right:3.5rem; }
+}
+
+
+.mirror-text { position:relative; }
+
+
+
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(30px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity:0; }
+  to   { opacity:1; }
+}
+.reveal {
+  opacity:0; transform:translateY(30px);
+  transition:opacity 1s ease, transform 1s ease;
+}
+.reveal.visible { opacity:1; transform:translateY(0); }
+.reveal-delay-1 { transition-delay:0.12s; }
+.reveal-delay-2 { transition-delay:0.24s; }
+.reveal-delay-3 { transition-delay:0.36s; }
+
+
+/* ─── RESPONSIVE ─── */
+@media (max-width:1100px) {
+  .footer-inner { padding:4rem 2rem 2.5rem; }
+  .footer-top { grid-template-columns:1fr; gap:3rem; }
+  .footer-nav { grid-template-columns:repeat(2,1fr); gap:2rem; }
+  .footer-bottom { flex-direction:column; align-items:flex-start; }
+  nav { padding:0.85rem 1.4rem; justify-content:space-between; }
+  .nav-logo { color:#B69A94; font-size:0.82rem; letter-spacing:0.08em; gap:0.4rem; white-space:nowrap; }
+  .nav-links { display:none; }
+  .nav-cta { display:none; }
+  .nav-mobile-rdv { display:flex; align-items:center; }
+  .burger-btn { display:flex; }
+  .mobile-menu { display:flex; }
+  .hero { grid-template-columns:1fr; min-height:auto; }
+  .hero-left { padding:7rem 2rem 3rem; order:1; }
+  .hero-eyebrow { align-items:flex-start; }
+  .hero-eyebrow::before { margin-top:0.72em; }
+  .hero-right { order:2; height:155vw; max-height:820px; }
+  .hero-img { object-position:center 18%; }
+  .hero-stat { bottom:1.5rem; right:1.5rem; padding:1rem 1.4rem; }
+  .hero-stat-num { font-size:2rem; }
+  .hero-coccinelle { width:70px; height:70px; bottom:2rem; right:1.5rem; }
+  .mirror, .quiz, .contact { grid-template-columns:1fr; gap:3.5rem; }
+  .approach-grid, .testimonials-grid, .portes-grid { grid-template-columns:1fr; gap:1.4rem; }
+  .direction-grid { grid-template-columns:1fr; gap:1.5rem; }
+  .direction-sep { display:none; }
+  .direction-col.eloigner { border-radius:22px; }
+  .direction-col.vers { border-radius:22px; }
+  .mirror, .approach, .quiz, .testimonials, .contact,
+  .portes, .direction, .citation, footer {
+    padding-left:2rem; padding-right:2rem;
+  }
+  .mirror, .approach, .quiz, .testimonials, .contact, .portes, .direction {
+    padding-top:6rem; padding-bottom:6rem;
+  }
+  .citation { padding:5rem 2rem; }
+  footer { padding:3rem 2rem; flex-direction:column; align-items:flex-start; gap:1.4rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <button class="burger-btn" id="burgerBtn" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="#" class="nav-logo">
+    <span>Elodie Nirennold</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#par-ou-commencer">Par où commencer</a></li>
+    <li><a href="#approche">L'approche</a></li>
+    <li><a href="#temoignages">Témoignages</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="https://tidycal.com/elodie-nirennold" target="_blank" class="nav-cta">Prendre rendez-vous</a>
+  <a href="https://tidycal.com/elodie-nirennold" target="_blank" class="nav-mobile-rdv">Rendez-vous</a>
+</nav>
+<!-- Menu mobile overlay -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" id="menuClose" aria-label="Fermer">✕</button>
+  <a href="#par-ou-commencer" class="menu-link">Par où commencer</a>
+  <a href="#approche" class="menu-link">L'approche</a>
+  <a href="#temoignages" class="menu-link">Témoignages</a>
+  <a href="#contact" class="menu-link">Contact</a>
+  <a href="https://tidycal.com/elodie-nirennold" target="_blank" class="menu-cta">Prendre rendez-vous</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-eyebrow">Ostéo somato-émotionnelle · Hypnose · Coaching intégratif</p>
+    <h1 class="hero-name">Elodie<br>Nirennold</h1>
+    <p class="hero-artiste" style="margin-bottom:0.7rem;">✧ Thérapeute intégrative</p>
+    <p class="hero-artiste">✧ Artiste de la résilience</p>
+    <p class="hero-tagline">Assez survécu<br>Il est temps d'habiter ta vie</p>
+    <p class="hero-sub">
+      Ton corps te parle, parfois avant que tu n'aies trouvé les mots.
+    </p>
+    <p class="hero-sub" style="margin-top:1rem;">Tu sais être solide. Tenir, anticiper, t'adapter, assurer.</p>
+    <p class="hero-sub" style="margin-top:1rem;margin-bottom:3rem;">Mais à force de vouloir tout maîtriser, préserver les liens et ne décevoir personne, tu as peut-être appris à survivre davantage qu'à vivre.<span style="display:block;margin-top:1rem;font-style:italic;">Et si tu n'avais plus besoin de t'épuiser ni de te trahir pour te sentir en sécurité, légitime et à ta place ?</span><span style="display:block;margin-top:1rem;">J'accompagne les personnes sensibles, atypiques et exigeantes envers elles-mêmes à explorer ce qui les maintient en état d'alerte, en reliant le corps, le subconscient et les relations. Pour retrouver la liberté d'être soi, de recevoir et d'avancer sans avoir constamment à se suradapter.</span></p>
+    <div class="hero-actions">
+      <a href="#par-ou-commencer" class="btn-primary">Par où commencer ?</a>
+      <a href="#approche" class="btn-ghost">Découvrir l'approche</a>
+    </div>
+    <div class="hero-badges">
+      <span class="badge"><span class="badge-dot"></span>Levallois-Perret</span>
+      <span class="badge"><span class="badge-dot"></span>Visio</span>
+      <span class="badge"><span class="badge-dot"></span>+18 ans de pratique</span>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img
+      src="https://coccinellodie.github.io/elodienirennold.com/photo%20pro%20cab%20Elodie%20Nirennold.JPG"
+      alt="" class="hero-img">
+    <div class="hero-img-overlay"></div>
+  </div>
+</section>
+
+<!-- BANDEAU -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="ticker-item">Ostéopathie somato-émotionnelle</span>
+    <span class="ticker-item">Hypnose</span>
+    <span class="ticker-item">Coaching intégratif</span>
+    <span class="ticker-item">Leaders sensibles & atypiques</span>
+    <span class="ticker-item">Profils neuroatypiques</span>
+    <span class="ticker-item">Peur de l'effondrement</span>
+    <span class="ticker-item">Survie relationnelle</span>
+    <span class="ticker-item">Corps · Émotions · Système nerveux</span>
+    <span class="ticker-item">Mémoires subconscientes</span>
+    <span class="ticker-item">Sécurité intérieure</span>
+    <span class="ticker-item">L'art de la résilience</span>
+    <span class="ticker-item ticker-coccinelle"><img src="coccinelle.png" alt="coccinelle" style="width:22px;height:22px;object-fit:contain;vertical-align:middle;opacity:0.85;"></span>
+    <span class="ticker-item">Levallois-Perret & Visio</span>
+    <span class="ticker-item">Ostéopathie somato-émotionnelle</span>
+    <span class="ticker-item">Hypnose</span>
+    <span class="ticker-item">Coaching intégratif</span>
+    <span class="ticker-item">Leaders sensibles & atypiques</span>
+    <span class="ticker-item">Profils neuroatypiques</span>
+    <span class="ticker-item">Peur de l'effondrement</span>
+    <span class="ticker-item">Survie relationnelle</span>
+    <span class="ticker-item">Corps · Émotions · Système nerveux</span>
+    <span class="ticker-item">Mémoires subconscientes</span>
+    <span class="ticker-item">Sécurité intérieure</span>
+    <span class="ticker-item">L'art de la résilience</span>
+    <span class="ticker-item ticker-coccinelle"><img src="coccinelle.png" alt="coccinelle" style="width:22px;height:22px;object-fit:contain;vertical-align:middle;opacity:0.85;"></span>
+    <span class="ticker-item">Levallois-Perret & Visio</span>
+  </div>
+</div>
+
+
+  <div class="cite-sep"></div>
+</div>
+
+<!-- MIROIR -->
+<section class="mirror" id="miroir">
+  <div class="mirror-left">
+    <p class="section-label reveal">Tu te reconnais ici ?</p>
+    <h2 class="mirror-title reveal reveal-delay-1">
+      Tu as appris à tenir. Mais à quel prix ?
+    </h2>
+    <p class="mirror-subtitle reveal reveal-delay-1"><em>Tu avances. Tu assumes. Tu réponds présent. Et pourtant, quelque chose en toi reste en alerte.</em></p>
+    <ul class="mirror-list reveal reveal-delay-2">
+      <li>Tu sais donner. Mais recevoir sans te sentir redevable est une autre histoire.</li>
+      <li>Tu sais aimer. Mais un silence, une distance ou un changement d'attitude peuvent suffire à ébranler ta sécurité.</li>
+      <li>Tu sais assurer. Mais tu redoutes ce qui pourrait arriver si tu cessais de tout contrôler.</li>
+      <li>Tu sais comprendre. Tu as déjà fait un travail immense sur toi. Pourtant, certains schémas continuent de se répéter.</li>
+      <li>Tu sais t'adapter. Mais tu ne sais plus toujours ce que tu veux vraiment, indépendamment de ce que les autres attendent.</li>
+    </ul>
+    <p class="reveal reveal-delay-2" style="margin-top:1.5rem;font-family:'Jost',sans-serif;font-weight:300;font-size:1.15rem;line-height:1.9;color:var(--brun);letter-spacing:0.01em;">Tu n'as pas besoin d'apprendre à être plus fort. Tu as peut-être besoin de découvrir comment ne plus devoir l'être tout le temps.</p>
+  </div>
+  <div class="mirror-right reveal reveal-delay-2">
+    <div class="mirror-card">
+      <span class="mirror-quote-mark">“</span>
+      <blockquote class="mirror-quote">
+        Tu survis dans le lien&nbsp;?<br>Avec toi-même et avec les autres...<br>Notre travail commence là.
+      </blockquote>
+      <div class="mirror-cta">
+        <p>Une émotion déborde et ta petite voix s'emballe&nbsp;?<br>Reçois mon outil offert pour la traverser.</p>
+        <a href="https://programmes.elodienirennold.com/outil-resistance-acceptation" target="_blank">Recevoir l'outil</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- PILIERS -->
+<section class="piliers">
+  <div class="piliers-header">
+    <p class="section-label reveal">Ce que j'accompagne en profondeur</p>
+    <h2 class="piliers-title reveal reveal-delay-1">Deux réalités que beaucoup des profils que j'accompagne vivent,<br>sans jamais les nommer.</h2>
+  </div>
+  <div class="piliers-grid">
+
+    <div class="pilier-card reveal">
+      <span class="pilier-num">01</span>
+      <h3 class="pilier-name">Peur de l'effondrement</h3>
+      <p class="pilier-desc">Tu tiens. De l'extérieur, tu assures. Mais intérieurement, quelque chose surveille en permanence, prêt à craquer si tu relâches. Ce n'est pas de la fragilité. C'est l'épuisement de tenir sans filet depuis trop longtemps.</p>
+      <ul class="pilier-signals">
+        <li>Craquer. Décevoir. Perdre pied.</li>
+        <li>Ne plus pouvoir tenir si tu relâches le contrôle.</li>
+        <li>Peur silencieuse de replonger dans un état d'effondrement.</li>
+        <li>Mental qui tourne la nuit, corps qui ne relâche pas.</li>
+      </ul>
+      <p class="pilier-desc" style="margin-top:1.2rem;font-style:italic;">Et si tu pouvais découvrir qu'il existe d'autres manières de te sentir en sécurité que de tout porter ?</p>
+    </div>
+
+    <div class="pilier-card reveal reveal-delay-1">
+      <span class="pilier-num">02</span>
+      <h3 class="pilier-name">Survie relationnelle</h3>
+      <p class="pilier-desc">Quand le lien vacille, quelque chose en toi vacille aussi. Tu surveilles l'état du lien en permanence, avec les autres, avec toi-même. Tu donnes avant qu'on demande. Tu t'effaces avant qu'on reproche. Ce n'est pas seulement de la générosité. C'est devenu, avec le temps, une stratégie de survie aussi.</p>
+      <ul class="pilier-signals">
+        <li>Panique quand une relation devient floue ou silencieuse.</li>
+        <li>Donner avant qu'on demande. S'effacer avant qu'on reproche.</li>
+        <li>Recevoir en calculant déjà comment rembourser.</li>
+        <li>Ne pas savoir tenir ta place sans perdre le lien.</li>
+      </ul>
+      <p class="pilier-desc" style="margin-top:1.2rem;font-style:italic;">Et si tu pouvais apprendre à préserver le lien sans t'y perdre ?</p>
+    </div>
+
+  </div>
+  <p class="piliers-sub reveal reveal-delay-2" style="text-align:center;max-width:620px;margin:3rem auto 0;font-style:italic;color:var(--brun);">Ces deux mécanismes s'entremêlent souvent. Et tous deux méritent d'être revisités et apaisés en douceur.</p>
+</section>
+
+
+
+
+
+
+
+
+<!-- ESPOIR -->
+<section class="espoir" id="espoir">
+  <img src="coccinelle.png" alt="" class="espoir-cocci reveal">
+  <h2 class="espoir-title reveal reveal-delay-1">Et si tu pouvais vivre autrement ?</h2>
+  <div class="espoir-lignes reveal reveal-delay-2">
+    <p>Te réveiller sans cette vigilance de fond.</p>
+    <p>Recevoir des choses agréables dans ta vie et simplement dire merci, au lieu de te demander si tu le mérites.</p>
+    <p>Traverser un silence ou une incertitude dans le lien sans que tout vacille.</p>
+    <p>Sentir ton corps comme un allié, plus comme une alarme.</p>
+  </div>
+  <p class="espoir-fin reveal reveal-delay-3">C'est ce que ton système peut réapprendre, à son rythme.</p>
+</section>
+
+<!-- PORTES D'ENTRÉE -->
+  <section class="portes" id="par-ou-commencer">
+  <div class="portes-header">
+    <p class="section-label reveal">Par où commencer</p>
+    <h2 class="portes-title reveal reveal-delay-1">Trois états.<br>Trois points de départ.</h2>
+    <p class="portes-sub reveal reveal-delay-2" style="text-wrap:balance;">Le corps, le subconscient, les liens.<br>Tu te reconnais dans plusieurs portes ? C'est fréquent : le coaching intégratif les relie toutes.</p>
+  </div>
+  <div class="portes-grid">
+
+    <a href="https://coccinellodie.github.io/elodienirennold.com/accompagnements.html#corps" class="porte-card reveal">
+      <span class="porte-lettre">A</span>
+      <span class="porte-dim">Le corps</span>
+      <p class="porte-phrase">"Mon corps me parle. Je ne peux plus l'ignorer."</p>
+      <p class="porte-desc">Douleurs inexpliquées, fatigue profonde, tensions qui reviennent. Le corps a commencé à parler plus fort.</p>
+      <span class="porte-tag">Ostéopathie · Massage</span>
+    </a>
+
+    <a href="https://coccinellodie.github.io/elodienirennold.com/accompagnements.html#hypnose" class="porte-card reveal reveal-delay-1">
+      <span class="porte-lettre">B</span>
+      <span class="porte-dim">Le subconscient</span>
+      <p class="porte-phrase">"J'ai tout compris. Rien ne change vraiment."</p>
+      <p class="porte-desc">Les mêmes schémas reviennent malgré le travail fait. La tête comprend, une part plus ancienne continue de réagir comme avant. C'est là que l'hypnose va chercher.</p>
+      <span class="porte-tag">Hypnose</span>
+    </a>
+
+    <a href="https://coccinellodie.github.io/elodienirennold.com/accompagnements.html#schemas" class="porte-card reveal reveal-delay-2">
+      <span class="porte-lettre">C</span>
+      <span class="porte-dim">Les liens</span>
+      <p class="porte-phrase">"Je tiens. Mais je veux vivre autrement."</p>
+      <p class="porte-desc">Tu fonctionnes, même bien de l'extérieur. Mais tu portes le lien à bout de bras, et une part de toi sait que tu passes à côté de l'essentiel. Tu veux un changement profond, et qu'il tienne.</p>
+      <span class="porte-tag">Coaching intégratif</span>
+    </a>
+
+  </div>
+</section>
+
+<!-- S'ÉLOIGNER / ALLER VERS -->
+<section class="direction">
+  <div class="direction-header">
+    <p class="section-label reveal">Le chemin</p>
+    <h2 class="direction-title reveal reveal-delay-1">D'abord <em>s'éloigner de.</em><br>Ensuite <em>aller vers.</em></h2>
+  </div>
+  <div class="direction-grid">
+
+    <div class="direction-col eloigner reveal">
+      <p class="direction-col-label">S'éloigner de</p>
+      <ul class="direction-list">
+        <li>La peur silencieuse de craquer ou de décevoir</li>
+        <li>La surveillance permanente de l'état du lien</li>
+        <li>Te trahir pour préserver le lien</li>
+        <li>Recevoir en calculant déjà comment rembourser</li>
+        <li>Le contrôle permanent, l'impossibilité de te reposer vraiment</li>
+        <li>La culpabilité dès que tu poses une limite</li>
+        <li>Vivre en fonction du regard et des attentes des autres</li>
+        <li>L'épuisement de comprendre sans que rien ne change</li>
+        <li>Les schémas qui se rejouent malgré tous tes efforts</li>
+        <li>La conviction que tenir est la seule option</li>
+        <li>Les justifications et les excuses qui gardent tout figé dans le rôle de victime</li>
+        <li>Une peur qui t'emprisonne au lieu de te protéger</li>
+      </ul>
+    </div>
+
+    <div class="direction-sep">
+      <div class="direction-sep-inner">→</div>
+    </div>
+
+    <div class="direction-col vers reveal reveal-delay-1">
+      <p class="direction-col-label">Aller vers</p>
+      <ul class="direction-list">
+        <li>Ne plus devoir choisir entre être toi-même et préserver tes liens</li>
+        <li>Rester stable même quand le lien se fragilise</li>
+        <li>Recevoir de l'amour, de l'aide ou de l'attention sans chercher immédiatement comment le rendre</li>
+        <li>Pouvoir te reposer sans craindre que tout s'effondre</li>
+        <li>Exprimer un besoin ou une limite sans être aussitôt envahi par la culpabilité</li>
+        <li>T'engager dans ce qui compte pour toi, sans que la peur du jugement décide toujours à ta place</li>
+        <li>Vivre selon ce qui t'anime, pas selon ce qu'on attend de toi</li>
+        <li>Une direction que tu reconnais dans ton corps avant de la comprendre dans ta tête</li>
+        <li>Faire de ta peur une alliée qui te protège avec intelligence, plutôt qu'une geôlière</li>
+        <li>Assumer avec maturité ce qui t'appartient, et découvrir à quel point cela rend libre</li>
+        <li>Retrouver de la place pour la joie, le désir, la spontanéité et les élans qui te ressemblent</li>
+        <li>La liberté et la paix qui ne dépendent plus de l'extérieur</li>
+      </ul>
+    </div>
+
+  </div>
+  <p class="reveal reveal-delay-2" style="max-width:640px;margin:4rem auto 0;text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:1.45rem;line-height:1.5;color:var(--brun);">Non pas devenir quelqu'un d'autre. Mais te donner progressivement la permission de vivre sans être constamment en train de te protéger.</p>
+</section>
+
+<!-- APPROCHE -->
+<section class="approach" id="approche">
+  <div class="approach-header">
+    <p class="section-label reveal">L'approche</p>
+    <h2 class="approach-title reveal reveal-delay-1">Comprendre est une première porte.<br>Incarner le changement en est une autre.</h2>
+    <p class="approach-sub reveal reveal-delay-2">Ce que l'on comprend n'est pas toujours ce que l'on parvient à vivre.</p>
+  </div>
+  <div class="reveal reveal-delay-2" style="max-width:700px;margin:0 auto 6rem;text-align:center;color:var(--brun);line-height:1.95;font-family:'Jost',sans-serif;font-weight:300;font-size:0.88rem;">
+    <p style="margin-bottom:2.2rem;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.5rem;line-height:1.45;color:#B8928B;">Tu n'es pas un problème à résoudre.<br>Tu es une personne à rencontrer dans toute sa complexité.</p>
+    <p style="margin-bottom:1.8rem;">Mon approche ne s'arrête ni au symptôme, ni au mental, ni à une lecture exclusivement émotionnelle de ce que tu traverses. Elle relie plusieurs dimensions de ton expérience : le corps, pour prêter attention aux tensions, aux sensations et aux réactions qui accompagnent ton vécu. Le subconscient, pour explorer les associations, les croyances et les automatismes qui influencent tes réactions. Les émotions et les relations, pour reconnaître ce qui se rejoue dans tes liens et expérimenter de nouvelles façons d'y prendre ta place. La vie concrète, parce qu'une prise de conscience prend tout son sens lorsqu'elle peut éclairer tes choix et tes actions au quotidien.</p>
+    <p style="margin-bottom:1.8rem;">Je ne cherche pas à te faire entrer dans une méthode. Je choisis avec toi les portes d'entrée les plus pertinentes, selon ce que tu vis, tes besoins et tes possibilités du moment.</p>
+    <p style="margin-bottom:1.8rem;">Avec de la douceur, de la précision, parfois des confrontations nécessaires, et toujours le respect de ton rythme et de ton autonomie.</p>
+    <p style="margin-bottom:1.8rem;">Il y a quelque chose de puissant à goûter à l'estime de soi depuis la responsabilité. Prendre l'entière responsabilité de tes ressentis et de tes actes, pas de ceux des autres, et jamais au prix de ta valeur, mène à la paix et à une véritable confiance en toi.</p>
+  </div>
+  <div class="approach-grid">
+
+    <a href="https://coccinellodie.github.io/elodienirennold.com/accompagnements.html#corps" class="approach-card reveal" style="text-decoration:none;color:inherit;">
+      <div class="approach-icon"><svg width="22" height="26" viewBox="0 0 22 26" fill="#4C320D" stroke="none">
+  <!-- Curved stem -->
+  <path d="M7 25 Q5 22 6 18 Q7 14 11 12 Q13 8 12 4" fill="none" stroke="#4C320D" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Bottom left leaf -->
+  <path d="M6 19 Q1 18 1 14 Q4 13 7 16 Q7.5 17.5 6 19Z"/>
+  <!-- Bottom right leaf -->
+  <path d="M9 18 Q12 14 17 15 Q17 18 13 19 Q11 19.5 9 18Z"/>
+  <!-- Middle left leaf -->
+  <path d="M8 13 Q3 11 3 7 Q7 7 9 10 Q9.5 11.5 8 13Z"/>
+  <!-- Middle right leaf -->
+  <path d="M11 12 Q14 8 19 8 Q19 12 15 13 Q13 13.5 11 12Z"/>
+  <!-- Top leaf -->
+  <path d="M12 7 Q10 3 12 1 Q14 3 13 7 Q12.5 7.5 12 7Z"/>
+</svg></div>
+      <h3 class="approach-card-title">Ostéopathie somato-émotionnelle & massage</h3>
+      <p class="approach-card-text">Le corps sait ce que le mental n'a pas réussi à intégrer. Ce que les mots n'ont pas pu dire, il le tient dans ses tissus, ses fascias, sa posture. On libère ce qui est enkysté pour redonner au corps sa capacité naturelle d'équilibration.</p>
+      <p class="approach-card-text" style="font-size:0.78rem;opacity:0.7;margin-top:0.8rem;">Stress, burn-out, insomnies, lumbago, torticolis, tendinites, migraines, douleurs intestinales, douleurs menstruelles, fatigue chronique, angoisses, troubles du sommeil.</p>
+      <p class="approach-card-signature">Je ne suis qu'un outil facilitateur de l'intelligence extraordinaire qui existe déjà au cœur de tes cellules.</p>
+    </a>
+
+    <a href="https://coccinellodie.github.io/elodienirennold.com/accompagnements.html#hypnose" class="approach-card reveal reveal-delay-1" style="text-decoration:none;color:inherit;">
+      <div class="approach-icon"><svg width="18" height="22" viewBox="0 0 18 22" fill="none" stroke="#4C320D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 C7 4 4 8 4 11 C4 14 7 18 13 20 C10 19 7 16 7 11 C7 6 10 3 13 2Z"/></svg></div>
+      <h3 class="approach-card-title">Hypnose</h3>
+      <p class="approach-card-text">En accédant aux strates profondes, on reprogramme les schémas qui se rejouent sans ton accord. Non pour supprimer le symptôme qui te protège mais pour lui permettre d'être compris, régulé, apaisé à la source.</p>
+      <p class="approach-card-text" style="font-size:0.78rem;opacity:0.7;margin-top:0.8rem;">Stress, insomnies, arrêt du tabac, peur du rejet, hypervigilance, troubles du sommeil, blocages émotionnels, deuils non traversés, schémas relationnels répétitifs.</p>
+      <p class="approach-card-signature">L'hypnose n'endort pas. Elle éveille à tout notre potentiel.</p>
+    </a>
+
+    <a href="https://coccinellodie.github.io/elodienirennold.com/accompagnements.html#schemas" class="approach-card reveal reveal-delay-2" style="text-decoration:none;color:inherit;">
+      <div class="approach-icon">✦</div>
+      <h3 class="approach-card-title">Coaching intégratif</h3>
+      <p class="approach-card-text">La prise de conscience ne suffit pas. Il faut un système nerveux régulé et de nouvelles connexions pour que ce qui a changé en séance tienne dans ta vie réelle.</p>
+      <p class="approach-card-text" style="font-size:0.78rem;margin-top:0.8rem;opacity:0.8;"><strong style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;">Objectifs de vie :</strong> paix intérieure, liberté émotionnelle, couple épanoui, reconversion, confiance, sens...<br><strong style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;">Objectifs de survie :</strong> éviter le rejet, chercher la reconnaissance, cacher sa vulnérabilité, contrôle et hypervigilance...</p>
+      <p class="approach-card-signature">Continuer séance par séance soulage. Un cadre dans la durée transforme.</p>
+    </a>
+
+  </div>
+  <p class="reveal" style="max-width:640px;margin:5rem auto 0;text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:1.45rem;line-height:1.5;color:var(--brun);">Mon intention : t'aider à ne plus confondre les stratégies qui t'ont protégé avec la personne que tu es.</p>
+</section>
+
+<!-- DOUTES / OBJECTIONS -->
+<section class="doutes" id="doutes">
+  <div class="doutes-header">
+    <p class="section-label reveal">Ce que tu te dis peut-être</p>
+    <h2 class="doutes-title reveal reveal-delay-1">Tu n'as pas à te battre davantage<br>contre toi-même.</h2>
+    <p class="doutes-sub reveal reveal-delay-2">Ces doutes sont légitimes. Je t'invite à les explorer avec curiosité et bienveillance.</p>
+  </div>
+  <div class="doutes-grid">
+
+    <div class="doute-card reveal">
+      <p class="doute-voix">« J'ai déjà tout essayé. Je suis peut-être juste comme ça. »</p>
+      <p class="doute-reponse">Thérapie, coaching, livres, prises de conscience : tu as déjà beaucoup fait. Si rien ne tient, ce n'est pas que tu es incapable de changer. C'est que le travail s'est surtout fait dans la tête, alors que ce qui se rejoue s'est installé dans ton système nerveux et dans ton subconscient bien avant les mots. C'est précisément à cet endroit que je travaille.</p>
+    </div>
+
+    <div class="doute-card reveal reveal-delay-1">
+      <p class="doute-voix">« Il me manque juste la discipline. Ou la bonne technique. »</p>
+      <p class="doute-reponse">Si c'était une question de volonté, tu aurais réussi depuis longtemps. Tes réactions ne sont pas des défauts à corriger : ce sont des protections qui t'ont permis de tenir. On ne les éradique pas. On leur montre qu'elles peuvent enfin se relâcher. Tu n'as pas à devenir quelqu'un d'autre pour vivre avec plus de joie et de légèreté.</p>
+    </div>
+
+    <div class="doute-card reveal">
+      <p class="doute-voix">« Je devrais pouvoir m'en sortir seul. »</p>
+      <p class="doute-reponse">C'est vrai, tu en es capable. Tu l'as fait toute ta vie. Mais tenir ne veut pas dire aller bien. Être accompagné n'est ni une dette, ni une faiblesse, ni une dépendance. C'est un appui, le temps que ta propre sécurité intérieure prenne le relais.</p>
+    </div>
+
+    <div class="doute-card reveal reveal-delay-1">
+      <p class="doute-voix">« Ce n'est pas encore assez grave. Il y a pire que moi, je ne devrais pas me plaindre. »</p>
+      <p class="doute-reponse">Ce que tu vis n'a pas besoin d'être comparé pour être légitime. Il n'y a pas de hiérarchie dans la souffrance. Tu n'as pas besoin d'attendre de craquer pour mériter du soutien. Le corps chuchote longtemps avant de crier. Plus tôt tu l'écoutes, moins il y a à réparer.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- OUTIL OFFERT -->
+<section class="quiz" id="outil">
+  <div class="quiz-content reveal reveal-delay-1">
+    <p class="section-label">Outil offert</p>
+    <h2 class="quiz-title">De la résistance à l'acceptation</h2>
+    <p class="quiz-desc" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.45rem;color:#B8928B;margin-bottom:1.2rem;">Arrête de le combattre. Travaille avec.</p>
+    <p class="quiz-desc">Quand une émotion te submerge et que ta petite voix s'emballe, ton réflexe est souvent de lutter. Ce processus guidé t'accompagne pas à pas pour traverser la vague au lieu de la combattre, et récupérer l'énergie prise dans le combat.</p>
+    <ul class="quiz-points">
+      <li>6 étapes guidées, 10 à 15 minutes, directement sur ton téléphone</li>
+      <li>Un accès immédiat quand ça déborde, pour revenir d'abord dans ton corps</li>
+      <li>Ce que ton émotion vient te dire, et où ça se joue pour toi : corps, subconscient ou liens</li>
+    </ul>
+    <a href="https://programmes.elodienirennold.com/outil-resistance-acceptation" target="_blank" class="btn-primary">Recevoir l'outil gratuitement</a>
+    <p style="margin-top:1.2rem;font-family:'Jost',sans-serif;font-weight:300;font-size:0.78rem;color:var(--brun);opacity:0.8;">Tu le reçois par email. Rien de ce que tu y écris n'est enregistré.</p>
+  </div>
+  <div class="quiz-visual reveal reveal-delay-2">
+    <img src="mockup-outil.jpg" alt="Outil De la résistance à l'acceptation, Elodie Nirennold" style="width:100%;max-width:560px;display:block;margin:0 auto;border-radius:24px;box-shadow:0 20px 60px rgba(76,50,13,0.12);">
+  </div>
+</section>
+
+<!-- QUI JE SUIS -->
+<section class="direction" id="qui-suis-je">
+  <div class="direction-header">
+    <p class="section-label reveal">Qui je suis</p>
+    <h2 class="direction-title reveal reveal-delay-1">Ce que je transmets, je l'ai traversé.</h2>
+  </div>
+  <div class="reveal reveal-delay-2" style="max-width:720px; margin:0 auto; text-align:left; color:var(--brun); line-height:1.95; font-family:'Jost',sans-serif; font-weight:300; font-size:0.88rem;">
+    <p style="margin-bottom:2rem;">Masseur-kinésithérapeute de formation, je touchais cette réalité sans pouvoir encore la nommer : le corps portait bien plus que ce que la rééducation pouvait atteindre. C'est en cherchant un thérapeute pour mes propres insomnies que j'ai découvert l'hypnose en 2012 et que tout a changé. Depuis, j'ai développé une approche qui relie le corps, les émotions et les mémoires subconscientes. Parce que j'ai vécu de l'intérieur la puissance de ces outils, je suis aujourd'hui thérapeute intégrative et je propose : l'ostéopathie somato-émotionnelle, l'hypnose et le coaching intégratif.</p>
+    <p style="margin-bottom:2rem;">Je m'émerveille encore, après toutes ces années, de l'intelligence que le corps déploie quand on lui offre enfin l'espace d'être entendu.</p>
+    <a href="https://coccinellodie.github.io/elodienirennold.com/mon-parcours.html" style="color:var(--brun); font-weight:400; text-decoration:underline; text-underline-offset:4px;">Découvrir mon parcours complet →</a>
+  </div>
+</section>
+
+<!-- CABINET PHOTO -->
+<div style="width:100%;background:var(--creme);">
+  <img src="https://coccinellodie.github.io/elodienirennold.com/cabinet.jpg" 
+       alt="Cabinet Elodie Nirennold" 
+       style="width:100%;height:auto;display:block;filter:brightness(0.97) saturate(0.9);">
+</div>
+
+
+
+
+
+
+<!-- TÉMOIGNAGES -->
+<section class="testimonials" id="temoignages">
+  <p class="section-label reveal">Témoignages</p>
+  <h2 class="testimonials-title reveal reveal-delay-1">Ils m'ont fait confiance <span style="font-size:0.6em;opacity:0.5;vertical-align:middle;">♡</span></h2>
+
+  <style>
+  .temoignages-widget { max-width:100%; }
+  .google-badge {
+    display:inline-flex; align-items:center; gap:8px;
+    background:var(--creme); border:1px solid rgba(182,154,148,0.2);
+    border-radius:40px; padding:6px 18px 6px 10px;
+    font-size:0.72rem; font-weight:300; font-family:'Jost',sans-serif;
+    color:var(--brun); letter-spacing:0.1em; text-transform:uppercase;
+    margin-bottom:3rem;
+  }
+  .g-icon { width:20px; height:20px; }
+  .carousel-outer { position:relative; overflow:hidden; }
+  .carousel-track {
+    display:flex; gap:1.5rem;
+    transition:transform 0.6s cubic-bezier(0.4,0,0.2,1);
+    will-change:transform;
+  }
+  .t-card {
+    flex:0 0 calc(33.333% - 1rem);
+    min-width:280px;
+    background:var(--vert-sapin);
+    border-radius:20px; padding:2.8rem 2.2rem 2rem;
+    display:flex; flex-direction:column; align-items:center; gap:1rem;
+    position:relative; overflow:hidden;
+    transition:transform 0.35s ease, box-shadow 0.35s;
+    cursor:pointer;
+    box-shadow:0 4px 24px rgba(36,61,31,0.15);
+    text-align:center;
+  }
+  .t-card:hover { transform:translateY(-5px); box-shadow:0 16px 50px rgba(36,61,31,0.2); }
+  .t-card::before { display:none; }
+  .t-stars { display:flex; gap:3px; justify-content:center; }
+  .t-star { color:#f2c55a; font-size:1rem; }
+  .t-avatar {
+    width:52px; height:52px; border-radius:50%;
+    background:linear-gradient(135deg, var(--rose-pale), var(--rose-clair));
+    display:flex; align-items:center; justify-content:center;
+    flex-shrink:0;
+    box-shadow:0 4px 14px rgba(0,0,0,0.15);
+  }
+  .t-avatar svg { width:28px; height:28px; }
+  .t-text {
+    font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:300;
+    font-size:1rem; line-height:1.78; color:rgba(247,241,232,0.88);
+    flex:1; position:relative; z-index:1;
+    display:-webkit-box; -webkit-line-clamp:7; -webkit-box-orient:vertical; overflow:hidden;
+  }
+  .t-name {
+    font-family:'Jost',sans-serif; font-weight:300;
+    font-size:0.63rem; letter-spacing:0.22em; text-transform:uppercase;
+    color:var(--rose-clair); margin-top:0.4rem; opacity:0.8;
+  }
+  .carousel-nav {
+    display:flex; align-items:center; justify-content:center;
+    gap:1.5rem; margin-top:2.5rem;
+  }
+  .nav-btn {
+    width:42px; height:42px; border-radius:50%;
+    border:1.5px solid rgba(182,154,148,0.3);
+    background:transparent; color:var(--brun);
+    cursor:pointer; display:flex; align-items:center; justify-content:center;
+    transition:all 0.25s ease;
+  }
+  .nav-btn:hover { border-color:var(--rose); color:var(--rose); }
+  .nav-btn svg { width:16px; height:16px; }
+  .nav-dots { display:flex; gap:7px; align-items:center; }
+  .t-dot {
+    width:5px; height:5px; border-radius:50%;
+    background:rgba(182,154,148,0.3); transition:all 0.3s ease; cursor:pointer;
+  }
+  .t-dot.active { width:20px; border-radius:3px; background:var(--vert-sapin); }
+  .temoignages-cta { text-align:center; margin-top:2.5rem; }
+  .temoignages-cta a {
+    display:inline-flex; align-items:center; gap:0.6rem;
+    border:1px solid rgba(182,154,148,0.3); border-radius:50px;
+    padding:0.85rem 2rem;
+    font-family:'Jost',sans-serif; font-weight:300;
+    font-size:0.65rem; letter-spacing:0.2em; text-transform:uppercase;
+    color:var(--brun); text-decoration:none;
+    transition:all 0.3s ease;
+  }
+  .temoignages-cta a:hover { border-color:var(--vert-sapin); color:var(--vert-sapin); }
+  @media(max-width:900px) { .t-card { flex:0 0 calc(50% - 0.75rem); } }
+  @media(max-width:580px) { .t-card { flex:0 0 100%; } }
+  </style>
+
+  <div class="temoignages-widget reveal">
+    <div class="google-badge">
+      <svg class="g-icon" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+      38 avis · Note 5/5
+    </div>
+
+    <div class="carousel-outer">
+      <div class="carousel-track" id="t-track">
+
+        <div class="t-card" onclick="window.open('https://g.page/r/CZgoML18fI5QEAE/review','_blank')">
+          <div class="t-stars"><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span></div>
+          <div class="t-avatar">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="white" opacity="0.9"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="white" opacity="0.75"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="white" opacity="0.6"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="white" opacity="0.9"/></svg>
+        </div>
+                    <p class="t-text">J'ai consulté Elodie pour une première séance d'ostéopathie et j'ai été profondément impressionnée par la qualité de son accompagnement. Son approche est à la fois douce, précise et extrêmement bienveillante. Je me suis sentie écoutée, en confiance et pleinement accueillie. Les effets se sont fait sentir progressivement, avec une réelle sensation de rééquilibrage global.</p>
+          <p class="t-name">— Donia Ben Ghorbal</p>
+        </div>
+
+        <div class="t-card" onclick="window.open('https://g.page/r/CZgoML18fI5QEAE/review','_blank')">
+          <div class="t-stars"><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span></div>
+          <div class="t-avatar">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="white" opacity="0.9"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="white" opacity="0.75"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="white" opacity="0.6"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="white" opacity="0.9"/></svg>
+        </div>
+                    <p class="t-text">J'ai eu la chance de suivre un coaching intégratif avec Élodie pendant près d'un an. Je ne m'attendais pas à des résultats aussi profonds en si peu de temps ! J'ai pu découvrir des aspects de moi-même que je n'avais jamais explorés en 36 ans de vie. Je ressens aujourd'hui un immense soulagement et une vraie clarté. Merci infiniment, Élodie.</p>
+          <p class="t-name">— Laetitia Bizot</p>
+        </div>
+
+        <div class="t-card" onclick="window.open('https://g.page/r/CZgoML18fI5QEAE/review','_blank')">
+          <div class="t-stars"><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span></div>
+          <div class="t-avatar">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="white" opacity="0.9"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="white" opacity="0.75"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="white" opacity="0.6"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="white" opacity="0.9"/></svg>
+        </div>
+                    <p class="t-text">Je recommande chaleureusement Elodie. C'est une ostéopathe exceptionnelle et les résultats ont été véritablement remarquables ! Non seulement elle a pris en charge mes problèmes physiques, mais son approche a également exploré l'aspect émotionnel, me permettant de libérer mes émotions et de retrouver une énergie nouvelle.</p>
+          <p class="t-name">— Raluca Nicolescu</p>
+        </div>
+
+        <div class="t-card" onclick="window.open('https://g.page/r/CZgoML18fI5QEAE/review','_blank')">
+          <div class="t-stars"><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span></div>
+          <div class="t-avatar">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="white" opacity="0.9"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="white" opacity="0.75"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="white" opacity="0.6"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="white" opacity="0.9"/></svg>
+        </div>
+                    <p class="t-text">L'expérience la plus bouleversante que j'ai pu vivre. Atteinte d'eczéma sévère depuis mon plus jeune âge, une séance d'hypnose a TOUT fait disparaître du jour au lendemain. Je vois Elodie régulièrement depuis et elle m'aide à affronter mes peurs, mes craintes et à apprendre à profiter de la vie !</p>
+          <p class="t-name">— Manon Prévot</p>
+        </div>
+
+        <div class="t-card" onclick="window.open('https://g.page/r/CZgoML18fI5QEAE/review','_blank')">
+          <div class="t-stars"><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span></div>
+          <div class="t-avatar">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="white" opacity="0.9"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="white" opacity="0.75"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="white" opacity="0.6"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="white" opacity="0.9"/></svg>
+        </div>
+                    <p class="t-text">La séance a été une véritable révélation, me permettant de mieux comprendre les liens entre mon corps et mes émotions. J'ai retrouvé un meilleur équilibre et surtout la douleur physique a disparu ! Merci pour votre écoute attentive et votre bienveillance.</p>
+          <p class="t-name">— Georgina Kpochan</p>
+        </div>
+
+        <div class="t-card" onclick="window.open('https://g.page/r/CZgoML18fI5QEAE/review','_blank')">
+          <div class="t-stars"><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span></div>
+          <div class="t-avatar">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="white" opacity="0.9"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="white" opacity="0.75"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="white" opacity="0.6"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="white" opacity="0.9"/></svg>
+        </div>
+                    <p class="t-text">Je suis tombé sur Elodie pour une douleur forte au niveau de la nuque. Après quelques séances d'ostéo, j'ai suivi un accompagnement plus long qui m'a réellement aidé à passer une période troublée. L'approche psycho-corporelle a été un vrai tournant et a aidé à mobiliser une nouvelle impulsion de vie. Je la conseille vivement depuis maintenant 2 ans.</p>
+          <p class="t-name">— Yh MNG</p>
+        </div>
+
+        <div class="t-card" onclick="window.open('https://g.page/r/CZgoML18fI5QEAE/review','_blank')">
+          <div class="t-stars"><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span></div>
+          <div class="t-avatar">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="white" opacity="0.9"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="white" opacity="0.75"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="white" opacity="0.6"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="white" opacity="0.9"/></svg>
+        </div>
+                    <p class="t-text">Ces deux séances m'ont été extrêmement bénéfiques, tant physiquement mes douleurs au dos se sont instantanément calmées que mentalement. J'ai retrouvé un sommeil serein, arrêté les insomnies, et une vraie paix intérieure. C'est très complet, très professionnel et à la fois très humain et réconfortant.</p>
+          <p class="t-name">— Virginie Groussard</p>
+        </div>
+        <div class="t-card" onclick="window.open('https://g.page/r/CZgoML18fI5QEAE/review','_blank')">
+          <div class="t-stars"><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span></div>
+          <div class="t-avatar">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="white" opacity="0.9"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="white" opacity="0.75"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="white" opacity="0.6"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="white" opacity="0.9"/></svg>
+        </div>
+          <p class="t-text">"Elodie est une coach d'une aide extrêmement précieuse. A l'écoute, empathique, avec des approches et des méthodes totalement différentes d'un psychologue classique, elle ne compte pas son temps pour apporter des solutions adaptées à la situation. Je ne pensais pas découvrir autant de choses en franchissant la porte. Osez, vous ne le regretterez pas !"</p>
+          <p class="t-name">— Celine F</p>
+        </div>
+
+
+      </div>
+    </div>
+
+    <div class="carousel-nav">
+      <button class="nav-btn" id="t-prev" aria-label="Précédent">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="nav-dots" id="t-dots"></div>
+      <button class="nav-btn" id="t-next" aria-label="Suivant">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+
+    <div class="temoignages-cta">
+      <a href="https://g.page/r/CZgoML18fI5QEAE/review" target="_blank" rel="noopener">
+        ✦ &nbsp;Laisser un avis Google
+      </a>
+    </div>
+  </div>
+
+  <script>
+  (function(){
+    const track = document.getElementById('t-track');
+    const dotsContainer = document.getElementById('t-dots');
+    const prevBtn = document.getElementById('t-prev');
+    const nextBtn = document.getElementById('t-next');
+    let current = 0;
+    function getVisible() {
+      const w = window.innerWidth;
+      if (w <= 580) return 1;
+      if (w <= 900) return 2;
+      return 3;
+    }
+    const total = track.children.length;
+    function maxIndex() { return Math.max(0, total - getVisible()); }
+    function buildDots() {
+      dotsContainer.innerHTML = '';
+      const count = maxIndex() + 1;
+      for (let i = 0; i < count; i++) {
+        const d = document.createElement('div');
+        d.className = 't-dot' + (i === current ? ' active' : '');
+        d.addEventListener('click', () => goTo(i));
+        dotsContainer.appendChild(d);
+      }
+    }
+    function goTo(index) {
+      current = Math.max(0, Math.min(index, maxIndex()));
+      const cardWidth = track.children[0].offsetWidth + 24;
+      track.style.transform = 'translateX(-' + (current * cardWidth) + 'px)';
+      document.querySelectorAll('.t-dot').forEach((d, i) => d.classList.toggle('active', i === current));
+    }
+    prevBtn.addEventListener('click', () => goTo(current - 1));
+    nextBtn.addEventListener('click', () => goTo(current + 1));
+    let autoTimer = setInterval(() => goTo(current + 1 > maxIndex() ? 0 : current + 1), 5000);
+    [prevBtn, nextBtn].forEach(b => b.addEventListener('click', () => {
+      clearInterval(autoTimer);
+      autoTimer = setInterval(() => goTo(current + 1 > maxIndex() ? 0 : current + 1), 5000);
+    }));
+    track.addEventListener('touchstart', e => { track._startX = e.touches[0].clientX; }, { passive: true });
+    track.addEventListener('touchend', e => {
+      const diff = track._startX - e.changedTouches[0].clientX;
+      if (Math.abs(diff) > 40) goTo(diff > 0 ? current + 1 : current - 1);
+    });
+    window.addEventListener('resize', () => { goTo(0); buildDots(); });
+    buildDots(); goTo(0);
+  })();
+  </script>
+
+</section>
+
+<!-- CITATIONS CAROUSEL -->
+<section class="citations-section">
+  <div class="citations-carousel-outer">
+    <div class="citations-track" id="c-track">
+
+      <div class="citation-slide">
+        <p class="citation-slide-text">Si tu écoutes ton corps lorsqu’il chuchote, tu n’auras pas à l’entendre crier.</p>
+        <span class="citation-slide-author">Sagesse tibétaine</span>
+      </div>
+
+      <div class="citation-slide dark">
+        <p class="citation-slide-text">Ta souffrance te pousse jusqu'à ce que ta vision te porte.</p>
+        <span class="citation-slide-author">Michael Beckwith</span>
+      </div>
+
+
+      <div class="citation-slide">
+        <p class="citation-slide-text">Chaque patient porte son propre médecin en lui. Nous excellons lorsque nous offrons au médecin qui réside en chaque patient l’occasion de se mettre au travail.</p>
+        <span class="citation-slide-author">Dr Albert Schweitzer</span>
+      </div>
+
+      <div class="citation-slide dark">
+        <p class="citation-slide-text">Le mental intuitif est un don sacré, le mental rationnel est un serviteur fidèle. Nous avons créé une société qui honore le serviteur et a oublié le don.</p>
+        <span class="citation-slide-author">Albert Einstein</span>
+      </div>
+
+      <div class="citation-slide">
+        <p class="citation-slide-text">Les crises, les bouleversements et la maladie ne surgissent pas par hasard. Ils nous servent d’indicateurs pour rectifier une trajectoire, explorer de nouvelles orientations.</p>
+        <span class="citation-slide-author">Carl Gustav Jung</span>
+      </div>
+
+    </div>
+  </div>
+  <div class="citations-nav">
+    <button class="citations-nav-btn" id="c-prev" aria-label="Précédent">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <div class="citations-nav-dots" id="c-dots"></div>
+    <button class="citations-nav-btn" id="c-next" aria-label="Suivant">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-left">
+    <p class="section-label reveal">Contact</p>
+    <h2 class="contact-title reveal reveal-delay-1">Commençons par échanger<br>ou <em>nous rencontrer.</em></h2>
+    <p class="contact-desc reveal reveal-delay-2">Inutile de tout comprendre avant de démarrer. Juste l'élan d'aller mieux et de faire un premier pas.</p>
+    <div class="contact-infos reveal reveal-delay-2">
+      <div class="contact-info">
+        <div class="contact-info-icon">📍</div>
+        <div>
+          <span class="contact-info-label">Cabinet</span>
+          <span class="contact-info-value">57 rue Marjolin<br>92300 Levallois-Perret<br>Mar · Mer · Ven · Sam</span>
+        </div>
+      </div>
+      <div class="contact-info">
+        <div class="contact-info-icon">💻</div>
+        <div>
+          <span class="contact-info-label">En ligne</span>
+          <span class="contact-info-value">Séances disponibles en visio</span>
+        </div>
+      </div>
+      <div class="contact-info">
+        <div class="contact-info-icon">✦</div>
+        <div>
+          <span class="contact-info-label">Instagram</span>
+          <span class="contact-info-value"><a href="https://instagram.com/coccinellodie" target="_blank" style="color:var(--brun-fonce);text-decoration:none;border-bottom:1px solid rgba(182,154,148,0.4);">@coccinellodie</a></span>
+        </div>
+      </div>
+    </div>
+    <div class="contact-email reveal reveal-delay-3" style="margin-top:2rem;padding:2rem 2.2rem;background:var(--creme);border-radius:18px;border:1px solid rgba(182,154,148,0.18);">
+      <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:1.05rem;color:var(--brun-fonce);margin-bottom:0.8rem;">Une question ? Un doute ? Écris-moi directement.</p>
+      <a href="mailto:contact@elodienirennold.com" style="font-family:'Jost',sans-serif;font-weight:300;font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--vert-sapin);text-decoration:none;display:inline-flex;align-items:center;gap:0.5rem;transition:gap 0.3s;">contact@elodienirennold.com →</a>
+    </div>
+  </div>
+  <div class="contact-cards reveal reveal-delay-1">
+    <a href="https://tidycal.com/elodie-nirennold" target="_blank" class="contact-card">
+      <h3>Séance en cabinet ou en visio</h3>
+      <p>Ostéopathie somato-émotionnelle, hypnose et massage de réharmonisation et ancrage. Réservation en ligne.</p>
+      <span class="contact-card-link">Réserver sur Tidycal</span>
+    </a>
+    <a href="https://tidycal.com/elodie-nirennold/appel-clarte-gratuit-coaching-integratif" target="_blank" class="contact-card">
+      <h3>Accompagnement en coaching intégratif</h3>
+      <p>Commence par un appel clarté gratuit pour faire un bilan et répondre à tes questions.</p>
+      <span class="contact-card-link">Réserver l'appel clarté</span>
+    </a>
+    <a href="https://coccinellodie.github.io/elodienirennold.com/mon-parcours.html" class="contact-card">
+      <h3>Mon parcours</h3>
+      <p>Un parcours construit par la passion, l'expérience, l'erreur et la transformation, pas uniquement par les livres et la théorie. Ce que je propose vient de là où j'ai cherché, erré et reconstruit. Depuis le corps.</p>
+      <span class="contact-card-link">Lire mon parcours</span>
+    </a>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="instagram-section" id="instagram">
+  <div class="instagram-inner">
+    <div class="instagram-header reveal">
+      <p class="section-label">Instagram</p>
+      <div class="instagram-title-row">
+        <svg class="ig-svg" viewBox="0 0 24 24" fill="none">
+          <defs>
+            <linearGradient id="ig-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#B69A94"/>
+              <stop offset="50%" stop-color="#977A5C"/>
+              <stop offset="100%" stop-color="#243D1F"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="20" height="20" rx="5.5" stroke="url(#ig-grad)" stroke-width="1.6" fill="none"/>
+          <circle cx="12" cy="12" r="4.2" stroke="url(#ig-grad)" stroke-width="1.5" fill="none"/>
+          <circle cx="17.4" cy="6.6" r="1" fill="url(#ig-grad)"/>
+        </svg>
+        <h2 class="instagram-title">Sur Instagram</h2>
+      </div>
+      <p class="instagram-tagline">Quelques graines d’inspiration et de réflexion</p>
+      <a class="instagram-handle" href="https://www.instagram.com/coccinellodie" target="_blank">@coccinellodie</a>
+    </div>
+
+    <div class="ig-grid reveal reveal-delay-1">
+      <a class="ig-cell" href="https://www.instagram.com/coccinellodie" target="_blank">
+        <img src="https://d1yei2z3i6k35z.cloudfront.net/308464/69cc2e253afa01.04202019_IMG_1833.jpg" alt="">
+        <div class="ig-overlay"><span>Voir</span></div>
+      </a>
+      <a class="ig-cell ig-tall" href="https://www.instagram.com/coccinellodie" target="_blank">
+        <img src="https://d1yei2z3i6k35z.cloudfront.net/308464/69cc2e253bd665.58491676_564F6042-29F1-46AD-B3B5-3331CA9F6D4D.JPG" alt="">
+        <div class="ig-overlay"><span>Voir</span></div>
+      </a>
+      <a class="ig-cell" href="https://www.instagram.com/coccinellodie" target="_blank">
+        <img src="https://d1yei2z3i6k35z.cloudfront.net/308464/69cc2e253c83f6.29724821_IMG_7101.JPG" alt="">
+        <div class="ig-overlay"><span>Voir</span></div>
+      </a>
+      <a class="ig-cell ig-tall" href="https://www.instagram.com/coccinellodie" target="_blank">
+        <img src="https://d1yei2z3i6k35z.cloudfront.net/308464/69cc2e253e5a70.58882318_IMG_8910.JPG" alt="">
+        <div class="ig-overlay"><span>Voir</span></div>
+      </a>
+      <a class="ig-cell" href="https://www.instagram.com/coccinellodie" target="_blank">
+        <img src="https://d1yei2z3i6k35z.cloudfront.net/308464/69cc2e253e5479.79361615_IMG_4544.jpg" alt="">
+        <div class="ig-overlay"><span>Voir</span></div>
+      </a>
+      <a class="ig-cell" href="https://www.instagram.com/coccinellodie" target="_blank">
+        <img src="https://d1yei2z3i6k35z.cloudfront.net/308464/69cc2e2541b742.63176206_IMG_45442.jpg" alt="">
+        <div class="ig-overlay"><span>Voir</span></div>
+      </a>
+      <a class="ig-cell" href="https://www.instagram.com/coccinellodie" target="_blank">
+        <img src="https://d1yei2z3i6k35z.cloudfront.net/308464/69cc2e253d58a9.97709351_IMG_6272.JPG" alt="">
+        <div class="ig-overlay"><span>Voir</span></div>
+      </a>
+      <a class="ig-cell" href="https://www.instagram.com/coccinellodie" target="_blank">
+        <img src="https://d1yei2z3i6k35z.cloudfront.net/308464/69cc2e253ed9a3.31510832_IMG_7723.JPG" alt="">
+        <div class="ig-overlay"><span>Voir</span></div>
+      </a>
+    </div>
+
+    <div class="ig-cta reveal">
+      <a href="https://www.instagram.com/coccinellodie" target="_blank" class="btn-primary">Me suivre sur Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="footer-name">Elodie Nirennold</span>
+        <span class="footer-tagline">Ostéopathie · Hypnose · Coaching Intégratif</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 Elodie Nirennold · Levallois-Perret</span>
+      <div class="footer-legal">
+        <a href="https://coccinellodie.github.io/elodienirennold.com/mentions-legales.html">Mentions légales</a>
+        <span class="footer-sep">·</span>
+        <a href="https://coccinellodie.github.io/elodienirennold.com/politique-de-confidentialite.html">Politique de confidentialité</a>
+        <span class="footer-sep">·</span>
+        <a href="https://coccinellodie.github.io/elodienirennold.com/cgv.html">CGV</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+
+// Citations carousel
+(function(){
+  const track = document.getElementById('c-track');
+  const dotsContainer = document.getElementById('c-dots');
+  const prevBtn = document.getElementById('c-prev');
+  const nextBtn = document.getElementById('c-next');
+  if (!track) return;
+  let current = 0;
+  function getVisible() { return window.innerWidth <= 1100 ? 1 : 2; }
+  const total = track.children.length;
+  function maxIndex() { return Math.max(0, total - getVisible()); }
+  function buildDots() {
+    dotsContainer.innerHTML = '';
+    for (let i = 0; i <= maxIndex(); i++) {
+      const d = document.createElement('div');
+      d.className = 'c-dot' + (i === current ? ' active' : '');
+      d.addEventListener('click', () => goTo(i));
+      dotsContainer.appendChild(d);
+    }
+  }
+  function goTo(index) {
+    current = Math.max(0, Math.min(index, maxIndex()));
+    const cardWidth = track.children[0].offsetWidth + 24;
+    track.style.transform = 'translateX(-' + (current * cardWidth) + 'px)';
+    document.querySelectorAll('.c-dot').forEach((d, i) => d.classList.toggle('active', i === current));
+  }
+  prevBtn.addEventListener('click', () => goTo(current - 1));
+  nextBtn.addEventListener('click', () => goTo(current + 1));
+  let autoTimer = setInterval(() => goTo(current + 1 > maxIndex() ? 0 : current + 1), 5500);
+  [prevBtn, nextBtn].forEach(b => b.addEventListener('click', () => {
+    clearInterval(autoTimer);
+    autoTimer = setInterval(() => goTo(current + 1 > maxIndex() ? 0 : current + 1), 5500);
+  }));
+  track.addEventListener('touchstart', e => { track._sx = e.touches[0].clientX; }, { passive:true });
+  track.addEventListener('touchend', e => {
+    const diff = track._sx - e.changedTouches[0].clientX;
+    if (Math.abs(diff) > 40) goTo(diff > 0 ? current + 1 : current - 1);
+  });
+  window.addEventListener('resize', () => { goTo(0); buildDots(); });
+  buildDots(); goTo(0);
+})();
+
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold:0.1 });
+reveals.forEach(el => observer.observe(el));
+</script>
+
+
+<!-- DOCTOLIB FLOATING BUTTON -->
+<style>
+@media screen and (max-width: 767px) {
+  #doctolib-btn { display: none !important; }
+}
+#doctolib-btn {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  background-color: #B69A94;
+  color: white;
+  font-family: Roboto, sans-serif;
+  font-size: 14px;
+  padding: 0 24px;
+  height: 48px;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  z-index: 9999;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+#doctolib-btn img {
+  height: 19px;
+  margin-left: 6px;
+}
+#doctolib-btn {
+  font-family: Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+</style>
+<a id="doctolib-btn" 
+   href="https://www.doctolib.fr/osteopathe/levallois-perret/elodie-nirennold/booking?bookingFunnelSource=external_referral&utm_campaign=website-button&utm_source=elodie-nirennold-website-button&utm_medium=referral&utm_content=withoutpreview-blue-floating-bottom-right&utm_term=elodie-nirennold" 
+   target="_blank">
+  <img src="doctolib-bouton.png" alt="Doctolib" style="height:19px;display:block;">
+</a>
+
+
+<script>
+(function() {
+  var burger = document.getElementById("burgerBtn");
+  var menu = document.getElementById("mobileMenu");
+  var close = document.getElementById("menuClose");
+  if (!burger || !menu) return;
+
+  function openMenu() {
+    menu.classList.add("open");
+    burger.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+  function closeMenu() {
+    menu.classList.remove("open");
+    burger.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  burger.addEventListener("click", function() {
+    menu.classList.contains("open") ? closeMenu() : openMenu();
+  });
+  if (close) close.addEventListener("click", closeMenu);
+
+  // fermer quand on clique sur un lien du menu
+  menu.querySelectorAll("a").forEach(function(a) {
+    a.addEventListener("click", closeMenu);
+  });
+})();
+</script>
+</body>
+</html>

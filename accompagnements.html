@@ -92,13 +92,27 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
 }
 .coaching-desc::before {
   content:'';
-  position:absolute; top:-80px; right:-80px;
+  position:absolute; top:40px; right:-120px; z-index:0;
   width:380px; height:380px; border-radius:50%;
   background:radial-gradient(circle, var(--rose-vapeur) 0%, transparent 65%);
   pointer-events:none;
 }
-.coaching-desc-inner { max-width:1100px; margin:0 auto; }
-.coaching-desc-lead { max-width:720px; margin-bottom:5rem; }
+
+/* ENFANTS */
+.enfants-card{margin:0 0 2.4rem;padding:2.2rem 2.2rem 1.8rem;border-radius:20px;
+  background:linear-gradient(135deg,rgba(206,163,155,0.16) 0%,rgba(139,162,136,0.12) 100%);
+  border:1px solid rgba(182,154,148,0.25);}
+.enfants-card p{font-family:'Jost',sans-serif;font-weight:300;font-size:0.84rem;line-height:1.9;color:var(--brun);margin-bottom:1rem;}
+.enfants-card p.enfants-titre{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:1.45rem;line-height:1.3;color:#B8928B;margin-bottom:0.8rem;}
+.enfants-card p.enfants-lead{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.15rem;line-height:1.5;color:var(--brun-fonce);}
+.enfants-card p.enfants-sous{font-size:0.62rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--rose);margin:1.4rem 0 0.6rem;}
+.enfants-card ul{list-style:none;padding:0;margin:0 0 1.2rem;}
+.enfants-card li{font-family:'Jost',sans-serif;font-weight:300;font-size:0.82rem;line-height:1.8;color:var(--brun);padding-left:1.2rem;position:relative;margin-bottom:0.3rem;}
+.enfants-card li::before{content:'✧';position:absolute;left:0;color:#CEA39B;font-size:0.7rem;top:0.15rem;}
+.enfants-card p.enfants-fin{font-style:italic;margin-bottom:0;}
+@media(max-width:1100px){.enfants-card{padding:1.8rem 1.4rem 1.4rem;}}
+.coaching-desc-inner { max-width:1100px; margin:0 auto; position:relative; z-index:1; }
+.coaching-desc-lead { max-width:860px; margin-bottom:5rem; }
 .coaching-desc-title {
   font-family:'Cormorant Garamond', serif; font-weight:400;
   font-size:clamp(2rem, 3.5vw, 3rem); color:var(--brun-fonce);
@@ -254,11 +268,11 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
     <p class="acc-label">Porte A · Le corps</p>
     <h2 class="acc-title">Ostéopathie<br>somato-émotionnelle</h2>
     <p class="acc-subtitle">"Mon corps me parle. Je ne peux plus l'ignorer."</p>
-    <p class="acc-desc">Et si tu avais perdu le réflexe de te fier à ton corps ? Et si tu avais oublié qu'il est un allié précieux qui te délivre des informations chaque jour ?</p>
+    <p class="acc-desc">Ton corps est un allié précieux. Chaque jour, il te délivre des informations. Il est temps de réapprendre à t'y fier.</p>
     <p class="acc-desc">Je suis convaincue que tout ce qui ne s'exprime pas s'imprime dans le subconscient et dans les mémoires cellulaires du corps. Les émotions sont de l'énergie en mouvement. Réprimées depuis des années, elles créent des nœuds énergétiques qui entraînent des dysfonctionnements dans notre santé. La somatisation devient alors le dernier recours de l'organisme pour exprimer ce qui est cristallisé.</p>
     <p class="acc-desc">L'approche somato-émotionnelle donne au corps la possibilité de se libérer des contraintes et des mémoires inscrites dans les tissus. À l'aide de techniques manuelles fonctionnelles et énergétiques douces sur l'appareil locomoteur, j'explore les déséquilibres et blocages. En plaçant le corps dans les meilleures conditions possibles, celui-ci retrouve ses capacités naturelles d'équilibration et son potentiel d'auto-guérison.</p>
     <p class="acc-desc">Ma spécialité est de faire le pont entre le corps et l'esprit : collecter les informations et émotions engrammées dans les structures en déséquilibre, adapter la stratégie thérapeutique, et procéder à un soin sur-mesure. L'équilibre du bassin est au cœur de ma pratique, car il constitue l'assise véritable de l'ensemble de l'organisme.</p>
-    <p class="acc-desc">Le massage de réharmonisation et d'ancrage complète ce travail quand le corps a besoin d'une approche plus enveloppante : régulation du système nerveux, relâchement des tensions de fond, retour au ressenti.</p>
+    <p class="acc-desc">Le massage de réharmonisation et d'ancrage complète ce travail quand le corps a besoin d'une approche plus enveloppante : régulation du système nerveux, relâchement des tensions de fond, retour au ressenti. Il inclut un vrai travail émotionnel : je mets des mots sur ce qui se libère, pour que l'émotion puisse être reconnue, circuler et s'intégrer.</p>
     <p class="acc-desc" style="font-style:italic;color:var(--rose);font-family:'Cormorant Garamond',serif;font-size:0.95rem;">Séances proposées à partir de 4 ans, avec accord parental.</p>
     <ul class="acc-list">
       <li>Douleurs physiques à composante émotionnelle</li>
@@ -269,7 +283,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
       <li>Besoin d'ancrage, de régulation douce du système nerveux</li>
     </ul>
     
-    <a href="https://www.doctolib.fr/osteopathe/neuilly-sur-seine/elodie-nirennold/booking?bookingFunnelSource=external_referral" target="_blank" class="btn-primary">Réserver</a>
+    <a href="https://www.doctolib.fr/osteopathe/levallois-perret/elodie-nirennold/booking?bookingFunnelSource=external_referral" target="_blank" class="btn-primary">Réserver</a>
   </div>
   <div class="acc-visual">
     <div class="acc-card">
@@ -291,7 +305,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
     <p class="acc-label">Porte A · Le corps, en complément</p>
     <h2 class="acc-title">Massage de réharmonisation<br>& ancrage</h2>
     <p class="acc-subtitle">Une expérience holistique entre libération corporelle, soin énergétique et décodage émotionnel.</p>
-    <p class="acc-desc">Ton corps sait, il ne triche jamais. Chaque tension, chaque crispation, chaque signe de fatigue est un message en attente d'être entendu. Ce massage t'invite à descendre de la tête au corps, à relancer les flux bloqués et à te reconnecter à ton intelligence somato-émotionnelle.</p>
+    <p class="acc-desc">Ton corps sait, il dit toujours vrai. Chaque tension, chaque crispation, chaque signe de fatigue est un message en attente d'être entendu. Ce massage t'invite à descendre de la tête au corps, à relancer les flux bloqués et à te reconnecter à ton intelligence somato-émotionnelle.</p>
     <p class="acc-desc">J'utilise une approche intuitive et ancrée, nourrie par mes ressentis des déséquilibres mécaniques, ma lecture énergétique du corps, et ma capacité à poser des mots sur les émotions qui demandent à être conscientisées et libérées. Ce soin agit autant sur le plan physique que sur les mémoires émotionnelles profondes.</p>
     <p class="acc-desc" style="font-style:italic;color:var(--rose);font-family:'Cormorant Garamond',serif;font-size:0.95rem;">Adapté aux adultes comme aux enfants. Ce soin est doux, profond, libérateur et respecte toujours le rythme intérieur de chacun.</p>
     <ul class="acc-list">
@@ -300,9 +314,9 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
       <li>Tu ressens une fatigue que le sommeil ne soulage plus</li>
       <li>Tes émotions débordent, ou au contraire s'anesthésient</li>
       <li>Tu traverses une période de transition ou de transformation intérieure</li>
-      <li>Tu rêves d'un espace doux pour déposer, relâcher, libérer tes inconforts</li>
+      <li>Tu sens le besoin de déposer ce que tu portes depuis longtemps</li>
     </ul>
-    <a href="https://www.doctolib.fr/osteopathe/neuilly-sur-seine/elodie-nirennold/booking?bookingFunnelSource=external_referral" target="_blank" class="btn-primary">Réserver</a>
+    <a href="https://www.doctolib.fr/osteopathe/levallois-perret/elodie-nirennold/booking?bookingFunnelSource=external_referral" target="_blank" class="btn-primary">Réserver</a>
   </div>
   <div class="acc-visual">
     <div class="acc-card">
@@ -325,9 +339,8 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
     <h2 class="acc-title">Hypnose</h2>
     <p class="acc-subtitle">"J'ai tout compris. Rien ne change vraiment."</p>
     <p class="acc-desc">Je pratique une hypnose douce et puissante dérivée de l'hypnose ericksonienne et de la méthode SAJECE. Je t'invite à suivre un chemin de transformation à travers des histoires métaphoriques. Les images et symboles cachés dans ces récits sont autant de graines de changement semées dans le subconscient pour remettre de la sécurité sur les douleurs passées et révéler de nouvelles ressources.</p>
-    <p class="acc-desc">La lecture énergétique de ta structure me permet de rapidement cibler les freins émotionnels prioritaires. Il ne s'agit pas de supprimer le symptôme qui te protège, mais de lui permettre d'être compris, régulé, apaisé à la source. Je t'accompagne à la rencontre des différentes parts de toi qui cohabitent parfois dans la dissonance celles qui protègent, contrôlent, fuient, portent la douleur. Plutôt que de lutter contre elles, je crée un espace sécurisé où chacune peut être entendue et réhabilitée dans sa juste fonction.</p>
+    <p class="acc-desc">La lecture énergétique de ta structure me permet de rapidement cibler les freins émotionnels prioritaires. Il ne s'agit pas de supprimer le symptôme qui te protège, mais de lui permettre d'être compris, régulé, apaisé à la source. Je t'accompagne à la rencontre des différentes parts de toi qui cohabitent parfois dans la dissonance : celles qui protègent, contrôlent, fuient, portent la douleur. Plutôt que de lutter contre elles, je crée un espace sécurisé où chacune peut être entendue et réhabilitée dans sa juste fonction.</p>
     <p class="acc-desc">Cette réconciliation intérieure permet de sortir des luttes internes silencieuses et d'ouvrir un chemin plus doux, plus stable vers ton équilibre profond. L'hypnose remet du mouvement là où la peur a progressivement figé les structures.</p>
-    <p class="acc-desc" style="font-style:italic;color:var(--rose);font-family:'Cormorant Garamond',serif;font-size:0.95rem;">Séances proposées à partir de 4 ans, avec accord parental.</p>
     <ul class="acc-list">
       <li>Stress, anxiété, insomnies</li>
       <li>Peur du rejet, de l'abandon, de l'effondrement</li>
@@ -336,7 +349,22 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
       <li>Blocages émotionnels profonds</li>
     </ul>
     
-    <a href="https://www.doctolib.fr/osteopathe/neuilly-sur-seine/elodie-nirennold/booking?bookingFunnelSource=external_referral" target="_blank" class="btn-primary">Réserver</a>
+    <div class="enfants-card">
+      <p class="enfants-titre">Hypnose pour enfants : un soin doux, ludique et profondément transformateur</p>
+      <p class="enfants-lead">Et si le corps et l'imaginaire de l'enfant détenaient déjà les clés de son mieux-être ?</p>
+      <p>Chez les jeunes enfants, l'hypnose se glisse dans leurs jeux, leurs histoires, leurs rêves éveillés. Elle utilise leur langage naturel : celui de l'imaginaire, du symbole, de l'émotion.</p>
+      <p>J'invite l'enfant à voyager dans un monde intérieur où tout devient possible : transformer ses peurs, déposer ce qui est trop lourd, retrouver le calme dans son corps, renforcer sa sécurité intérieure. Selon son âge, sa sensibilité et ses besoins, j'utilise des contes métaphoriques, des images ressources ou des jeux symboliques, toujours avec bienveillance et au rythme de l'enfant.</p>
+      <p class="enfants-sous">Quelques exemples d'accompagnement</p>
+      <ul>
+        <li>Stress, anxiété, peurs nocturnes ou scolaires</li>
+        <li>Troubles du sommeil, cauchemars, agitation</li>
+        <li>Somatisations : maux de ventre, douleurs inexpliquées, énurésie, eczéma</li>
+        <li>Difficultés émotionnelles ou comportementales : colère, timidité, hypersensibilité</li>
+        <li>Transitions de vie : séparation, déménagement, arrivée d'un petit frère ou d'une petite sœur</li>
+      </ul>
+      <p class="enfants-fin">Chaque séance est unique, co-créée dans un climat de confiance avec l'enfant, parfois avec la présence rassurante du parent en début ou en fin de séance. Séances à partir de 4 ans, avec accord parental.</p>
+    </div>
+    <a href="https://www.doctolib.fr/osteopathe/levallois-perret/elodie-nirennold/booking?bookingFunnelSource=external_referral" target="_blank" class="btn-primary">Réserver</a>
   </div>
   <div class="acc-visual">
     <div class="acc-card">
@@ -361,7 +389,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
   </div>
   <div class="acc-visual">
     <div class="acc-card">
-      <p class="acc-card-title">"Je ne travaille pas uniquement avec ce que tu me dis. Je travaille avec ce que ton système exprime."</p>
+      <p class="acc-card-title">"Je travaille avec ce que tu me dis, et avec tout ce que ton système exprime."</p>
       <ul class="acc-card-items">
         <li>Corps, système nerveux, mécanismes intérieurs</li>
         <li>Lecture énergétique fine de ta structure</li>
@@ -379,7 +407,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
     <div class="coaching-desc-lead">
       <h2 class="coaching-desc-title">Tu tiens tout à l'extérieur.<br>Tu vis avec la peur de craquer à l'intérieur.</h2>
       <p class="coaching-desc-sub">Un accompagnement profond et sur mesure qui relie le corps, le système nerveux, les mécanismes intérieurs et la vie concrète. Pour sortir durablement des schémas d'épuisement, de sur-adaptation et de tension intérieure.</p>
-      <p class="coaching-desc-sub">Il ne s'agit pas de te corriger ni de te pousser à devenir quelqu'un d'autre. Il s'agit de comprendre ton fonctionnement, d'apaiser ce qui est en surcharge et de réintégrer les parts de toi mises de côté pour tenir, performer ou protéger les autres.</p>
+      <p class="coaching-desc-sub">Je t'aide à comprendre ton fonctionnement, à apaiser ce qui est en surcharge et à réintégrer les parts de toi mises de côté pour tenir, performer ou protéger les autres.</p>
     <p class="coaching-desc-sub">Entre vouloir se réaliser et devoir survivre, il existe un territoire souvent invisible : celui des tensions retenues, des émotions non digérées et des empreintes laissées par l'histoire. C'est précisément là que le coaching intégratif intervient.</p>
     </div>
 
@@ -415,15 +443,15 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
       <div class="coaching-desc-cadre-text">
         <p class="cadre-titre">Séance ponctuelle ou cadre dans la&nbsp;durée&nbsp;?</p>
         <p class="cadre-lead">Les séances ponctuelles ouvrent et soulagent.</p>
-        <p>Mais sans cadre, le système revient à ce qu'il connaît. Non par manque de volonté : c'est physiologique.</p>
+        <p>Mais sans cadre, le système revient à ce qu'il connaît. C'est physiologique.</p>
         <p class="cadre-accent">Un cadre dans la durée, c'est ce qui fait que les changements tiennent.</p>
 
         <div class="cadre-rose">
           <p class="cadre-titre rose">Et si tu te dis « j'ai déjà&nbsp;essayé… »</p>
           <p>Thérapie, coaching, livres : tu as déjà beaucoup compris. Et pourtant, les mêmes schémas reviennent.</p>
-          <p>Ce n'est pas un manque de volonté. Comprendre ne suffit pas à changer : ce qui se rejoue vit dans le corps et le système nerveux. C'est là que je travaille.</p>
-          <p class="cadre-citation">Et si l'envie de tout arrêter surgit en route, ce n'est pas un échec. C'est la matière même du chemin.</p>
-          <p class="cadre-fin">Le cadre est là pour ça. Il ne se dérobe pas.</p>
+          <p>Comprendre ouvre la porte. Le changement, lui, se joue dans le corps et le système nerveux. C'est là que je travaille.</p>
+          <p class="cadre-citation">Si l'envie de tout arrêter surgit en route, accueille-la : c'est la matière même du chemin.</p>
+          <p class="cadre-fin">Le cadre est là pour ça. Il tient.</p>
         </div>
       </div>
       <div class="coaching-desc-cadre-cta">

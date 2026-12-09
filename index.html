@@ -65,10 +65,10 @@ nav {
   flex-shrink:0;
   opacity:0.85;
 }
-.nav-links { display:flex; gap:2.8rem; list-style:none; }
+.nav-links { display:flex; gap:clamp(1rem, 1.6vw, 2rem); list-style:none; }
 .nav-links a {
   font-family:'Jost', sans-serif; font-weight:300;
-  font-size:0.7rem; letter-spacing:0.22em; text-transform:uppercase;
+  font-size:0.66rem; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap;
   color:var(--brun); text-decoration:none; transition:color 0.3s;
 }
 .nav-links a:hover { color:var(--brun-fonce); }
@@ -637,7 +637,7 @@ nav {
 /* ─── DOUTES / OBJECTIONS ─── */
 .doutes { padding:10rem 8rem; background:var(--blanc); position:relative; overflow:hidden; }
 .doutes::before {
-  content:''; position:absolute; top:-100px; right:-100px;
+  content:''; position:absolute; top:40px; right:-140px; z-index:0;
   width:420px; height:420px; border-radius:50%;
   background:radial-gradient(circle, var(--rose-vapeur) 0%, transparent 65%);
   pointer-events:none;
@@ -985,6 +985,9 @@ nav {
 }
 .contact-card-link::after { content:'→'; }
 .contact-card:hover .contact-card-link { gap:0.8rem; }
+a.contact-card-link { text-decoration:none; }
+.contact-card-links { display:flex; flex-direction:column; align-items:flex-start; gap:0.9rem; }
+.contact-card-links .contact-card-link:hover { color:var(--brun-fonce); }
 
 
 /* ─── INSTAGRAM ─── */
@@ -1401,7 +1404,10 @@ footer::before {
   </a>
   <ul class="nav-links">
     <li><a href="#par-ou-commencer">Par où commencer</a></li>
+    <li><a href="accompagnements.html">Accompagnements</a></li>
     <li><a href="#approche">L'approche</a></li>
+    <li><a href="#outil">Outil offert</a></li>
+    <li><a href="#qui-suis-je">Qui je suis</a></li>
     <li><a href="#temoignages">Témoignages</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -1412,7 +1418,10 @@ footer::before {
 <div class="mobile-menu" id="mobileMenu">
   <button class="mobile-menu-close" id="menuClose" aria-label="Fermer">✕</button>
   <a href="#par-ou-commencer" class="menu-link">Par où commencer</a>
+  <a href="accompagnements.html" class="menu-link">Accompagnements</a>
   <a href="#approche" class="menu-link">L'approche</a>
+  <a href="#outil" class="menu-link">Outil offert</a>
+  <a href="#qui-suis-je" class="menu-link">Qui je suis</a>
   <a href="#temoignages" class="menu-link">Témoignages</a>
   <a href="#contact" class="menu-link">Contact</a>
   <a href="https://tidycal.com/elodie-nirennold" target="_blank" class="menu-cta">Prendre rendez-vous</a>
@@ -1499,7 +1508,7 @@ footer::before {
       <li>Tu sais comprendre. Tu as déjà fait un travail immense sur toi. Pourtant, certains schémas continuent de se répéter.</li>
       <li>Tu sais t'adapter. Mais tu ne sais plus toujours ce que tu veux vraiment, indépendamment de ce que les autres attendent.</li>
     </ul>
-    <p class="reveal reveal-delay-2" style="margin-top:1.5rem;font-family:'Jost',sans-serif;font-weight:300;font-size:1.15rem;line-height:1.9;color:var(--brun);letter-spacing:0.01em;">Tu n'as pas besoin d'apprendre à être plus fort. Tu as peut-être besoin de découvrir comment ne plus devoir l'être tout le temps.</p>
+    <p class="reveal reveal-delay-2" style="margin-top:1.5rem;font-family:'Jost',sans-serif;font-weight:300;font-size:1.15rem;line-height:1.9;color:var(--brun);letter-spacing:0.01em;">Tu n'as pas besoin d'apprendre à être plus fort. Tu as besoin de découvrir comment ne plus devoir l'être tout le temps.</p>
   </div>
   <div class="mirror-right reveal reveal-delay-2">
     <div class="mirror-card">
@@ -1508,8 +1517,8 @@ footer::before {
         Tu survis dans le lien&nbsp;?<br>Avec toi-même et avec les autres...<br>Notre travail commence là.
       </blockquote>
       <div class="mirror-cta">
-        <p>Une émotion déborde et ta petite voix s'emballe&nbsp;?<br>Reçois mon outil offert pour la traverser.</p>
-        <a href="https://programmes.elodienirennold.com/outil-resistance-acceptation" target="_blank">Recevoir l'outil</a>
+        <p>Une émotion déborde et ta petite voix s'emballe&nbsp;?<br>Reçois mon outil pour la traverser.</p>
+        <a href="https://programmes.elodienirennold.com/outil-resistance-acceptation" target="_blank">Recevoir l'outil offert</a>
       </div>
     </div>
   </div>
@@ -1520,14 +1529,14 @@ footer::before {
 <section class="piliers">
   <div class="piliers-header">
     <p class="section-label reveal">Ce que j'accompagne en profondeur</p>
-    <h2 class="piliers-title reveal reveal-delay-1">Deux réalités que beaucoup des profils que j'accompagne vivent,<br>sans jamais les nommer.</h2>
+    <h2 class="piliers-title reveal reveal-delay-1">Deux réalités que beaucoup des profils<br>que j'accompagne vivent en silence.</h2>
   </div>
   <div class="piliers-grid">
 
     <div class="pilier-card reveal">
       <span class="pilier-num">01</span>
       <h3 class="pilier-name">Peur de l'effondrement</h3>
-      <p class="pilier-desc">Tu tiens. De l'extérieur, tu assures. Mais intérieurement, quelque chose surveille en permanence, prêt à craquer si tu relâches. Ce n'est pas de la fragilité. C'est l'épuisement de tenir sans filet depuis trop longtemps.</p>
+      <p class="pilier-desc">Tu tiens. De l'extérieur, tu assures. Mais intérieurement, quelque chose surveille en permanence, prêt à craquer si tu relâches. C'est l'épuisement de quelqu'un qui tient sans filet depuis trop longtemps.</p>
       <ul class="pilier-signals">
         <li>Craquer. Décevoir. Perdre pied.</li>
         <li>Ne plus pouvoir tenir si tu relâches le contrôle.</li>
@@ -1540,7 +1549,7 @@ footer::before {
     <div class="pilier-card reveal reveal-delay-1">
       <span class="pilier-num">02</span>
       <h3 class="pilier-name">Survie relationnelle</h3>
-      <p class="pilier-desc">Quand le lien vacille, quelque chose en toi vacille aussi. Tu surveilles l'état du lien en permanence, avec les autres, avec toi-même. Tu donnes avant qu'on demande. Tu t'effaces avant qu'on reproche. Ce n'est pas seulement de la générosité. C'est devenu, avec le temps, une stratégie de survie aussi.</p>
+      <p class="pilier-desc">Quand le lien vacille, quelque chose en toi vacille aussi. Tu surveilles l'état du lien en permanence, avec les autres, avec toi-même. Tu donnes avant qu'on demande. Tu t'effaces avant qu'on reproche. Ta générosité est réelle. Mais avec le temps, elle est aussi devenue une stratégie de survie.</p>
       <ul class="pilier-signals">
         <li>Panique quand une relation devient floue ou silencieuse.</li>
         <li>Donner avant qu'on demande. S'effacer avant qu'on reproche.</li>
@@ -1569,7 +1578,7 @@ footer::before {
     <p>Te réveiller sans cette vigilance de fond.</p>
     <p>Recevoir des choses agréables dans ta vie et simplement dire merci, au lieu de te demander si tu le mérites.</p>
     <p>Traverser un silence ou une incertitude dans le lien sans que tout vacille.</p>
-    <p>Sentir ton corps comme un allié, plus comme une alarme.</p>
+    <p>Sentir ton corps redevenir un allié, et non un ennemi.</p>
   </div>
   <p class="espoir-fin reveal reveal-delay-3">C'est ce que ton système peut réapprendre, à son rythme.</p>
 </section>
@@ -1595,7 +1604,7 @@ footer::before {
       <span class="porte-lettre">B</span>
       <span class="porte-dim">Le subconscient</span>
       <p class="porte-phrase">"J'ai tout compris. Rien ne change vraiment."</p>
-      <p class="porte-desc">Les mêmes schémas reviennent malgré le travail fait. La tête comprend, une part plus ancienne continue de réagir comme avant. C'est là que l'hypnose va chercher.</p>
+      <p class="porte-desc">Les mêmes schémas reviennent malgré le travail fait. La tête comprend, une part plus ancienne continue de réagir comme avant. Pour que ça bouge, il faut passer de l'étage conscient à l'étage subconscient : c'est là que l'hypnose agit.</p>
       <span class="porte-tag">Hypnose</span>
     </a>
 
@@ -1659,7 +1668,7 @@ footer::before {
     </div>
 
   </div>
-  <p class="reveal reveal-delay-2" style="max-width:640px;margin:4rem auto 0;text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:1.45rem;line-height:1.5;color:var(--brun);">Non pas devenir quelqu'un d'autre. Mais te donner progressivement la permission de vivre sans être constamment en train de te protéger.</p>
+  <p class="reveal reveal-delay-2" style="max-width:640px;margin:4rem auto 0;text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:1.45rem;line-height:1.5;color:var(--brun);">Être plus authentique et te donner progressivement l'autorisation de vivre sans chercher constamment à te protéger.</p>
 </section>
 
 <!-- APPROCHE -->
@@ -1667,14 +1676,13 @@ footer::before {
   <div class="approach-header">
     <p class="section-label reveal">L'approche</p>
     <h2 class="approach-title reveal reveal-delay-1">Comprendre est une première porte.<br>Incarner le changement en est une autre.</h2>
-    <p class="approach-sub reveal reveal-delay-2">Ce que l'on comprend n'est pas toujours ce que l'on parvient à vivre.</p>
   </div>
   <div class="reveal reveal-delay-2" style="max-width:700px;margin:0 auto 6rem;text-align:center;color:var(--brun);line-height:1.95;font-family:'Jost',sans-serif;font-weight:300;font-size:0.88rem;">
-    <p style="margin-bottom:2.2rem;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.5rem;line-height:1.45;color:#B8928B;">Tu n'es pas un problème à résoudre.<br>Tu es une personne à rencontrer dans toute sa complexité.</p>
-    <p style="margin-bottom:1.8rem;">Mon approche ne s'arrête ni au symptôme, ni au mental, ni à une lecture exclusivement émotionnelle de ce que tu traverses. Elle relie plusieurs dimensions de ton expérience : le corps, pour prêter attention aux tensions, aux sensations et aux réactions qui accompagnent ton vécu. Le subconscient, pour explorer les associations, les croyances et les automatismes qui influencent tes réactions. Les émotions et les relations, pour reconnaître ce qui se rejoue dans tes liens et expérimenter de nouvelles façons d'y prendre ta place. La vie concrète, parce qu'une prise de conscience prend tout son sens lorsqu'elle peut éclairer tes choix et tes actions au quotidien.</p>
-    <p style="margin-bottom:1.8rem;">Je ne cherche pas à te faire entrer dans une méthode. Je choisis avec toi les portes d'entrée les plus pertinentes, selon ce que tu vis, tes besoins et tes possibilités du moment.</p>
+    <p style="margin-bottom:2.2rem;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.5rem;line-height:1.45;color:#B8928B;">Je te rencontre dans toutes tes dimensions :<br>ton corps, ton histoire, tes liens, ta vie.</p>
+    <p style="margin-bottom:1.8rem;">Mon approche ne s'arrête ni au symptôme, ni au mental, ni à une lecture exclusivement émotionnelle de ce que tu traverses. Elle relie plusieurs dimensions de ton expérience : le corps, pour prêter attention aux tensions, aux sensations et aux réactions qui accompagnent ton vécu. Le subconscient, pour explorer les associations, les croyances et les automatismes qui influencent tes réactions. Les émotions et les relations, pour reconnaître ce qui se rejoue dans tes liens et expérimenter de nouvelles façons d'y prendre ta place. La vie concrète, là où le changement doit tenir.</p>
+    <p style="margin-bottom:1.8rem;">Je choisis avec toi les portes d'entrée qui conviennent à ce que tu vis aujourd'hui.</p>
     <p style="margin-bottom:1.8rem;">Avec de la douceur, de la précision, parfois des confrontations nécessaires, et toujours le respect de ton rythme et de ton autonomie.</p>
-    <p style="margin-bottom:1.8rem;">Il y a quelque chose de puissant à goûter à l'estime de soi depuis la responsabilité. Prendre l'entière responsabilité de tes ressentis et de tes actes, pas de ceux des autres, et jamais au prix de ta valeur, mène à la paix et à une véritable confiance en toi.</p>
+    <p style="margin-bottom:1.8rem;">Goûter à l'estime de soi depuis la responsabilité, c'est puissant. Assumer tes ressentis et tes actes, laisser aux autres les leurs, en gardant ta valeur intacte : c'est de là que naissent la paix et une vraie confiance en toi.</p>
   </div>
   <div class="approach-grid">
 
@@ -1702,7 +1710,7 @@ footer::before {
     <a href="https://coccinellodie.github.io/elodienirennold.com/accompagnements.html#hypnose" class="approach-card reveal reveal-delay-1" style="text-decoration:none;color:inherit;">
       <div class="approach-icon"><svg width="18" height="22" viewBox="0 0 18 22" fill="none" stroke="#4C320D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 C7 4 4 8 4 11 C4 14 7 18 13 20 C10 19 7 16 7 11 C7 6 10 3 13 2Z"/></svg></div>
       <h3 class="approach-card-title">Hypnose</h3>
-      <p class="approach-card-text">En accédant aux strates profondes, on reprogramme les schémas qui se rejouent sans ton accord. Non pour supprimer le symptôme qui te protège mais pour lui permettre d'être compris, régulé, apaisé à la source.</p>
+      <p class="approach-card-text">En accédant aux strates profondes, on reprogramme les schémas qui se rejouent sans ton accord. Le symptôme qui te protège est écouté, compris, puis apaisé à la source.</p>
       <p class="approach-card-text" style="font-size:0.78rem;opacity:0.7;margin-top:0.8rem;">Stress, insomnies, arrêt du tabac, peur du rejet, hypervigilance, troubles du sommeil, blocages émotionnels, deuils non traversés, schémas relationnels répétitifs.</p>
       <p class="approach-card-signature">L'hypnose n'endort pas. Elle éveille à tout notre potentiel.</p>
     </a>
@@ -1710,7 +1718,7 @@ footer::before {
     <a href="https://coccinellodie.github.io/elodienirennold.com/accompagnements.html#schemas" class="approach-card reveal reveal-delay-2" style="text-decoration:none;color:inherit;">
       <div class="approach-icon">✦</div>
       <h3 class="approach-card-title">Coaching intégratif</h3>
-      <p class="approach-card-text">La prise de conscience ne suffit pas. Il faut un système nerveux régulé et de nouvelles connexions pour que ce qui a changé en séance tienne dans ta vie réelle.</p>
+      <p class="approach-card-text">Pour que ce qui change en séance tienne dans ta vie, il faut un système nerveux régulé, de nouvelles connexions et le courage de prendre de nouvelles décisions.</p>
       <p class="approach-card-text" style="font-size:0.78rem;margin-top:0.8rem;opacity:0.8;"><strong style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;">Objectifs de vie :</strong> paix intérieure, liberté émotionnelle, couple épanoui, reconversion, confiance, sens...<br><strong style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;">Objectifs de survie :</strong> éviter le rejet, chercher la reconnaissance, cacher sa vulnérabilité, contrôle et hypervigilance...</p>
       <p class="approach-card-signature">Continuer séance par séance soulage. Un cadre dans la durée transforme.</p>
     </a>
@@ -1723,7 +1731,7 @@ footer::before {
 <section class="doutes" id="doutes">
   <div class="doutes-header">
     <p class="section-label reveal">Ce que tu te dis peut-être</p>
-    <h2 class="doutes-title reveal reveal-delay-1">Tu n'as pas à te battre davantage<br>contre toi-même.</h2>
+    <h2 class="doutes-title reveal reveal-delay-1">Assez lutté contre toi-même.<br>Il est temps de faire équipe.</h2>
     <p class="doutes-sub reveal reveal-delay-2">Ces doutes sont légitimes. Je t'invite à les explorer avec curiosité et bienveillance.</p>
   </div>
   <div class="doutes-grid">
@@ -1735,12 +1743,12 @@ footer::before {
 
     <div class="doute-card reveal reveal-delay-1">
       <p class="doute-voix">« Il me manque juste la discipline. Ou la bonne technique. »</p>
-      <p class="doute-reponse">Si c'était une question de volonté, tu aurais réussi depuis longtemps. Tes réactions ne sont pas des défauts à corriger : ce sont des protections qui t'ont permis de tenir. On ne les éradique pas. On leur montre qu'elles peuvent enfin se relâcher. Tu n'as pas à devenir quelqu'un d'autre pour vivre avec plus de joie et de légèreté.</p>
+      <p class="doute-reponse">Si c'était uniquement une question de volonté, tu aurais réussi depuis longtemps, car de la volonté, tu en as à revendre. Tes réactions ne sont pas des défauts à corriger : ce sont des protections qui t'ont permis de tenir. On ne les éradique pas, on les remercie. Puis on leur montre qu'elles peuvent enfin se relâcher. Tu n'as pas à devenir quelqu'un d'autre pour vivre avec plus de joie et de légèreté.</p>
     </div>
 
     <div class="doute-card reveal">
       <p class="doute-voix">« Je devrais pouvoir m'en sortir seul. »</p>
-      <p class="doute-reponse">C'est vrai, tu en es capable. Tu l'as fait toute ta vie. Mais tenir ne veut pas dire aller bien. Être accompagné n'est ni une dette, ni une faiblesse, ni une dépendance. C'est un appui, le temps que ta propre sécurité intérieure prenne le relais.</p>
+      <p class="doute-reponse">C'est vrai, tu en es capable. Tu l'as fait toute ta vie. Mais tenir et aller bien sont deux choses différentes. Être accompagné n'est ni une faiblesse ni une dépendance. C'est t'offrir un appui le temps que ta propre sécurité intérieure prenne le relais. Apprendre à recevoir fait aussi partie du chemin.</p>
     </div>
 
     <div class="doute-card reveal reveal-delay-1">
@@ -1755,8 +1763,8 @@ footer::before {
 <section class="quiz" id="outil">
   <div class="quiz-content reveal reveal-delay-1">
     <p class="section-label">Outil offert</p>
-    <h2 class="quiz-title">De la résistance à l'acceptation</h2>
-    <p class="quiz-desc" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.45rem;color:#B8928B;margin-bottom:1.2rem;">Arrête de le combattre. Travaille avec.</p>
+    <h2 class="quiz-title">De la Résistance à l'Acceptation</h2>
+    <p class="quiz-desc" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.45rem;color:#B8928B;margin-bottom:1.2rem;">Arrête de combattre tes ressentis. Travaille avec.</p>
     <p class="quiz-desc">Quand une émotion te submerge et que ta petite voix s'emballe, ton réflexe est souvent de lutter. Ce processus guidé t'accompagne pas à pas pour traverser la vague au lieu de la combattre, et récupérer l'énergie prise dans le combat.</p>
     <ul class="quiz-points">
       <li>6 étapes guidées, 10 à 15 minutes, directement sur ton téléphone</li>
@@ -1767,7 +1775,7 @@ footer::before {
     <p style="margin-top:1.2rem;font-family:'Jost',sans-serif;font-weight:300;font-size:0.78rem;color:var(--brun);opacity:0.8;">Tu le reçois par email. Rien de ce que tu y écris n'est enregistré.</p>
   </div>
   <div class="quiz-visual reveal reveal-delay-2">
-    <img src="mockup-outil.jpg" alt="Outil De la résistance à l'acceptation, Elodie Nirennold" style="width:100%;max-width:560px;display:block;margin:0 auto;border-radius:24px;box-shadow:0 20px 60px rgba(76,50,13,0.12);">
+    <img src="mockup-outil.jpg" alt="Outil De la Résistance à l'Acceptation, Elodie Nirennold" style="width:100%;max-width:560px;display:block;margin:0 auto;border-radius:24px;box-shadow:0 20px 60px rgba(76,50,13,0.12);">
   </div>
 </section>
 
@@ -1775,10 +1783,11 @@ footer::before {
 <section class="direction" id="qui-suis-je">
   <div class="direction-header">
     <p class="section-label reveal">Qui je suis</p>
-    <h2 class="direction-title reveal reveal-delay-1">Ce que je transmets, je l'ai traversé.</h2>
+    <h2 class="direction-title reveal reveal-delay-1">Du corps que l'on rééduque<br>au corps que l'on écoute.</h2>
+    <p class="reveal reveal-delay-2" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:clamp(1.2rem,1.8vw,1.45rem);line-height:1.5;color:#B8928B;margin-top:1rem;">Ma curiosité m'a emmenée bien plus loin que la rééducation.</p>
   </div>
   <div class="reveal reveal-delay-2" style="max-width:720px; margin:0 auto; text-align:left; color:var(--brun); line-height:1.95; font-family:'Jost',sans-serif; font-weight:300; font-size:0.88rem;">
-    <p style="margin-bottom:2rem;">Masseur-kinésithérapeute de formation, je touchais cette réalité sans pouvoir encore la nommer : le corps portait bien plus que ce que la rééducation pouvait atteindre. C'est en cherchant un thérapeute pour mes propres insomnies que j'ai découvert l'hypnose en 2012 et que tout a changé. Depuis, j'ai développé une approche qui relie le corps, les émotions et les mémoires subconscientes. Parce que j'ai vécu de l'intérieur la puissance de ces outils, je suis aujourd'hui thérapeute intégrative et je propose : l'ostéopathie somato-émotionnelle, l'hypnose et le coaching intégratif.</p>
+    <p style="margin-bottom:2rem;">Masseur-kinésithérapeute de formation, je touchais cette réalité sans pouvoir encore la nommer : le corps portait bien plus que ce que mes mains de kiné pouvaient atteindre. C'est en cherchant un thérapeute pour mes propres insomnies que j'ai découvert l'hypnose en 2012 et que tout a changé. Depuis, j'ai développé une approche qui relie le corps, les émotions et les mémoires subconscientes. Parce que j'ai vécu de l'intérieur la puissance de ces outils, je suis aujourd'hui thérapeute intégrative et je propose : l'ostéopathie somato-émotionnelle, l'hypnose et le coaching intégratif.</p>
     <p style="margin-bottom:2rem;">Je m'émerveille encore, après toutes ces années, de l'intelligence que le corps déploie quand on lui offre enfin l'espace d'être entendu.</p>
     <a href="https://coccinellodie.github.io/elodienirennold.com/mon-parcours.html" style="color:var(--brun); font-weight:400; text-decoration:underline; text-underline-offset:4px;">Découvrir mon parcours complet →</a>
   </div>
@@ -2088,7 +2097,7 @@ footer::before {
   <div class="contact-left">
     <p class="section-label reveal">Contact</p>
     <h2 class="contact-title reveal reveal-delay-1">Commençons par échanger<br>ou <em>nous rencontrer.</em></h2>
-    <p class="contact-desc reveal reveal-delay-2">Inutile de tout comprendre avant de démarrer. Juste l'élan d'aller mieux et de faire un premier pas.</p>
+    <p class="contact-desc reveal reveal-delay-2">L'élan d'aller mieux suffit pour faire un premier pas.</p>
     <div class="contact-infos reveal reveal-delay-2">
       <div class="contact-info">
         <div class="contact-info-icon">📍</div>
@@ -2118,11 +2127,14 @@ footer::before {
     </div>
   </div>
   <div class="contact-cards reveal reveal-delay-1">
-    <a href="https://tidycal.com/elodie-nirennold" target="_blank" class="contact-card">
+    <div class="contact-card">
       <h3>Séance en cabinet ou en visio</h3>
-      <p>Ostéopathie somato-émotionnelle, hypnose et massage de réharmonisation et ancrage. Réservation en ligne.</p>
-      <span class="contact-card-link">Réserver sur Tidycal</span>
-    </a>
+      <p>Un espace pour déposer ce que tu portes depuis trop longtemps. Ensemble, on écoute ce que ton corps a à dire, et quelque chose peut enfin bouger.</p>
+      <div class="contact-card-links">
+        <a href="https://tidycal.com/elodie-nirennold" target="_blank" class="contact-card-link">Réserver en ligne</a>
+        <a href="https://www.doctolib.fr/osteopathe/levallois-perret/elodie-nirennold/booking?bookingFunnelSource=external_referral" target="_blank" class="contact-card-link">Réserver sur Doctolib</a>
+      </div>
+    </div>
     <a href="https://tidycal.com/elodie-nirennold/appel-clarte-gratuit-coaching-integratif" target="_blank" class="contact-card">
       <h3>Accompagnement en coaching intégratif</h3>
       <p>Commence par un appel clarté gratuit pour faire un bilan et répondre à tes questions.</p>
@@ -2311,6 +2323,16 @@ reveals.forEach(el => observer.observe(el));
   font-size: 13px;
   font-weight: 500;
   letter-spacing: 0.05em;
+}
+
+/* Nav : passe en menu burger dès que les 7 onglets n'ont plus la place */
+.nav-logo span, .nav-cta { white-space:nowrap; }
+@media(max-width:1320px) {
+  .nav-links { display:none; }
+  .nav-cta { display:none; }
+  .nav-mobile-rdv { display:flex; align-items:center; }
+  .burger-btn { display:flex; }
+  .mobile-menu { display:flex; }
 }
 </style>
 <a id="doctolib-btn" 

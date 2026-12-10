@@ -247,19 +247,47 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
   .coaching-pas-list { grid-template-columns:1fr; }
 }
 
+
+/* Décors en dégradé : toujours derrière le texte */
+.page-header,.acc-card,.coaching-desc-cadre,.page-cta{isolation:isolate}
+.page-header::before,.acc-card::before,.coaching-desc-cadre::before,.page-cta::before{z-index:-1}
+
+/* ─── Finitions (audit design) ─── */
+@media(max-width:600px){
+  nav{padding:1.2rem 1.5rem!important}
+  .nav-logo{font-size:0.82rem;letter-spacing:0.16em;white-space:nowrap}
+  .nav-back{white-space:nowrap;letter-spacing:0.14em}
+}
+h1,h2,h3{text-wrap:balance}
+
+:root{ --texte:#86694C; }
+.acc-desc:not([style]),.acc-list li,.coaching-desc-list li,.coaching-desc-sub,.page-sub,.enfants-card p:not([class]),.enfants-fin,footer .footer-copy,.footer-legal a{color:var(--texte)}
+.acc-desc:not([style]),.coaching-desc-sub{font-size:0.92rem}
+.acc-list li,.coaching-desc-list li,.enfants-card p:not([class]){font-size:0.9rem}
+/* Encart cadre : boutons lisibles sur le vert */
+.coaching-desc-cadre-cta .btn-primary{background:var(--creme);color:var(--vert-sapin);box-shadow:0 10px 30px rgba(0,0,0,0.18)}
+.coaching-desc-cadre-cta .btn-primary:hover{background:#fff;color:var(--vert-sapin)}
+.coaching-desc-cadre-cta .btn-primary-light{background:transparent;color:var(--creme);border:1px solid rgba(247,241,232,0.45);box-shadow:none}
+.coaching-desc-cadre-cta .btn-primary-light:hover{background:rgba(247,241,232,0.08)}
+@media(max-width:600px){
+  .acc-desc:not([style]),.coaching-desc-sub,.acc-list li,.coaching-desc-list li,.enfants-card p:not([class]){font-size:0.95rem}
+  .acc-label,.page-label{font-size:0.7rem}
+  .footer-legal{flex-wrap:wrap;gap:0.6rem 1.4rem}
+  .coaching-desc-cadre-cta a{width:100%;justify-content:center;text-align:center;letter-spacing:0.14em}
+}
 </style>
 </head>
 <body>
 
 <nav>
-  <a href="https://coccinellodie.github.io/elodienirennold.com/" class="nav-logo">Elodie Nirennold</a>
-  <a href="https://coccinellodie.github.io/elodienirennold.com/" class="nav-back">Retour</a>
+  <a href="./" class="nav-logo">Elodie Nirennold</a>
+  <a href="./" class="nav-back">Retour</a>
 </nav>
 
 <div class="page-header">
   <p class="page-label">Accompagnements</p>
   <h1 class="page-title">Ton corps sait<br>avant ta tête.</h1>
-  <p class="page-sub">Trois approches complémentaires. Un fil commun : revenir à toi, depuis le corps.</p>
+  <p class="page-sub">Trois approches complémentaires. Un fil commun&nbsp;: revenir à toi, depuis le corps.</p>
 </div>
 
 <!-- OSTÉO -->
@@ -267,12 +295,12 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
   <div class="acc-text">
     <p class="acc-label">Porte A · Le corps</p>
     <h2 class="acc-title">Ostéopathie<br>somato-émotionnelle</h2>
-    <p class="acc-subtitle">"Mon corps me parle. Je ne peux plus l'ignorer."</p>
+    <p class="acc-subtitle">«&nbsp;Mon corps me parle. Je ne peux plus l'ignorer.&nbsp;»</p>
     <p class="acc-desc">Ton corps est un allié précieux. Chaque jour, il te délivre des informations. Il est temps de réapprendre à t'y fier.</p>
     <p class="acc-desc">Je suis convaincue que tout ce qui ne s'exprime pas s'imprime dans le subconscient et dans les mémoires cellulaires du corps. Les émotions sont de l'énergie en mouvement. Réprimées depuis des années, elles créent des nœuds énergétiques qui entraînent des dysfonctionnements dans notre santé. La somatisation devient alors le dernier recours de l'organisme pour exprimer ce qui est cristallisé.</p>
     <p class="acc-desc">L'approche somato-émotionnelle donne au corps la possibilité de se libérer des contraintes et des mémoires inscrites dans les tissus. À l'aide de techniques manuelles fonctionnelles et énergétiques douces sur l'appareil locomoteur, j'explore les déséquilibres et blocages. En plaçant le corps dans les meilleures conditions possibles, celui-ci retrouve ses capacités naturelles d'équilibration et son potentiel d'auto-guérison.</p>
-    <p class="acc-desc">Ma spécialité est de faire le pont entre le corps et l'esprit : collecter les informations et émotions engrammées dans les structures en déséquilibre, adapter la stratégie thérapeutique, et procéder à un soin sur-mesure. L'équilibre du bassin est au cœur de ma pratique, car il constitue l'assise véritable de l'ensemble de l'organisme.</p>
-    <p class="acc-desc">Le massage de réharmonisation et d'ancrage complète ce travail quand le corps a besoin d'une approche plus enveloppante : régulation du système nerveux, relâchement des tensions de fond, retour au ressenti. Il inclut un vrai travail émotionnel : je mets des mots sur ce qui se libère, pour que l'émotion puisse être reconnue, circuler et s'intégrer.</p>
+    <p class="acc-desc">Ma spécialité est de faire le pont entre le corps et l'esprit&nbsp;: collecter les informations et émotions engrammées dans les structures en déséquilibre, adapter la stratégie thérapeutique, et procéder à un soin sur-mesure. L'équilibre du bassin est au cœur de ma pratique, car il constitue l'assise véritable de l'ensemble de l'organisme.</p>
+    <p class="acc-desc">Le massage de réharmonisation et d'ancrage complète ce travail quand le corps a besoin d'une approche plus enveloppante&nbsp;: régulation du système nerveux, relâchement des tensions de fond, retour au ressenti. Il inclut un vrai travail émotionnel&nbsp;: je mets des mots sur ce qui se libère, pour que l'émotion puisse être reconnue, circuler et s'intégrer.</p>
     <p class="acc-desc" style="font-style:italic;color:var(--rose);font-family:'Cormorant Garamond',serif;font-size:0.95rem;">Séances proposées à partir de 4 ans, avec accord parental.</p>
     <ul class="acc-list">
       <li>Douleurs physiques à composante émotionnelle</li>
@@ -287,7 +315,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
   </div>
   <div class="acc-visual">
     <div class="acc-card">
-      <p class="acc-card-title">"Je ne suis qu'un outil facilitateur de l'intelligence extraordinaire qui existe déjà au cœur de tes cellules."</p>
+      <p class="acc-card-title">«&nbsp;Je ne suis qu'un outil facilitateur de l'intelligence extraordinaire qui existe déjà au cœur de tes cellules.&nbsp;»</p>
       <ul class="acc-card-items">
         <li>Techniques manuelles fonctionnelles et énergétiques</li>
         <li>Lecture énergétique des déséquilibres</li>
@@ -320,7 +348,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
   </div>
   <div class="acc-visual">
     <div class="acc-card">
-      <p class="acc-card-title">"Quand le corps se relâche, l'émotion circule et l'harmonie revient."</p>
+      <p class="acc-card-title">«&nbsp;Quand le corps se relâche, l'émotion circule et l'harmonie revient.&nbsp;»</p>
       <ul class="acc-card-items">
         <li>Dos, membres inférieurs, pieds</li>
         <li>Soin somatique et énergétique</li>
@@ -337,9 +365,9 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
 <div class="acc-text">
     <p class="acc-label">Porte B · Le subconscient</p>
     <h2 class="acc-title">Hypnose</h2>
-    <p class="acc-subtitle">"J'ai tout compris. Rien ne change vraiment."</p>
+    <p class="acc-subtitle">«&nbsp;J'ai tout compris. Rien ne change vraiment.&nbsp;»</p>
     <p class="acc-desc">Je pratique une hypnose douce et puissante dérivée de l'hypnose ericksonienne et de la méthode SAJECE. Je t'invite à suivre un chemin de transformation à travers des histoires métaphoriques. Les images et symboles cachés dans ces récits sont autant de graines de changement semées dans le subconscient pour remettre de la sécurité sur les douleurs passées et révéler de nouvelles ressources.</p>
-    <p class="acc-desc">La lecture énergétique de ta structure me permet de rapidement cibler les freins émotionnels prioritaires. Il ne s'agit pas de supprimer le symptôme qui te protège, mais de lui permettre d'être compris, régulé, apaisé à la source. Je t'accompagne à la rencontre des différentes parts de toi qui cohabitent parfois dans la dissonance : celles qui protègent, contrôlent, fuient, portent la douleur. Plutôt que de lutter contre elles, je crée un espace sécurisé où chacune peut être entendue et réhabilitée dans sa juste fonction.</p>
+    <p class="acc-desc">La lecture énergétique de ta structure me permet de rapidement cibler les freins émotionnels prioritaires. Il ne s'agit pas de supprimer le symptôme qui te protège, mais de lui permettre d'être compris, régulé, apaisé à la source. Je t'accompagne à la rencontre des différentes parts de toi qui cohabitent parfois dans la dissonance&nbsp;: celles qui protègent, contrôlent, fuient, portent la douleur. Plutôt que de lutter contre elles, je crée un espace sécurisé où chacune peut être entendue et réhabilitée dans sa juste fonction.</p>
     <p class="acc-desc">Cette réconciliation intérieure permet de sortir des luttes internes silencieuses et d'ouvrir un chemin plus doux, plus stable vers ton équilibre profond. L'hypnose remet du mouvement là où la peur a progressivement figé les structures.</p>
     <ul class="acc-list">
       <li>Stress, anxiété, insomnies</li>
@@ -350,17 +378,17 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
     </ul>
     
     <div class="enfants-card">
-      <p class="enfants-titre">Hypnose pour enfants : un soin doux, ludique et profondément transformateur</p>
-      <p class="enfants-lead">Et si le corps et l'imaginaire de l'enfant détenaient déjà les clés de son mieux-être ?</p>
-      <p>Chez les jeunes enfants, l'hypnose se glisse dans leurs jeux, leurs histoires, leurs rêves éveillés. Elle utilise leur langage naturel : celui de l'imaginaire, du symbole, de l'émotion.</p>
-      <p>J'invite l'enfant à voyager dans un monde intérieur où tout devient possible : transformer ses peurs, déposer ce qui est trop lourd, retrouver le calme dans son corps, renforcer sa sécurité intérieure. Selon son âge, sa sensibilité et ses besoins, j'utilise des contes métaphoriques, des images ressources ou des jeux symboliques, toujours avec bienveillance et au rythme de l'enfant.</p>
+      <p class="enfants-titre">Hypnose pour enfants&nbsp;: un soin doux, ludique et profondément transformateur</p>
+      <p class="enfants-lead">Et si le corps et l'imaginaire de l'enfant détenaient déjà les clés de son mieux-être&nbsp;?</p>
+      <p>Chez les jeunes enfants, l'hypnose se glisse dans leurs jeux, leurs histoires, leurs rêves éveillés. Elle utilise leur langage naturel&nbsp;: celui de l'imaginaire, du symbole, de l'émotion.</p>
+      <p>J'invite l'enfant à voyager dans un monde intérieur où tout devient possible&nbsp;: transformer ses peurs, déposer ce qui est trop lourd, retrouver le calme dans son corps, renforcer sa sécurité intérieure. Selon son âge, sa sensibilité et ses besoins, j'utilise des contes métaphoriques, des images ressources ou des jeux symboliques, toujours avec bienveillance et au rythme de l'enfant.</p>
       <p class="enfants-sous">Quelques exemples d'accompagnement</p>
       <ul>
         <li>Stress, anxiété, peurs nocturnes ou scolaires</li>
         <li>Troubles du sommeil, cauchemars, agitation</li>
-        <li>Somatisations : maux de ventre, douleurs inexpliquées, énurésie, eczéma</li>
-        <li>Difficultés émotionnelles ou comportementales : colère, timidité, hypersensibilité</li>
-        <li>Transitions de vie : séparation, déménagement, arrivée d'un petit frère ou d'une petite sœur</li>
+        <li>Somatisations&nbsp;: maux de ventre, douleurs inexpliquées, énurésie, eczéma</li>
+        <li>Difficultés émotionnelles ou comportementales&nbsp;: colère, timidité, hypersensibilité</li>
+        <li>Transitions de vie&nbsp;: séparation, déménagement, arrivée d'un petit frère ou d'une petite sœur</li>
       </ul>
       <p class="enfants-fin">Chaque séance est unique, co-créée dans un climat de confiance avec l'enfant, parfois avec la présence rassurante du parent en début ou en fin de séance. Séances à partir de 4 ans, avec accord parental.</p>
     </div>
@@ -368,7 +396,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
   </div>
   <div class="acc-visual">
     <div class="acc-card">
-      <p class="acc-card-title">"L'hypnose n'endort pas. Elle éveille à tout notre potentiel."</p>
+      <p class="acc-card-title">«&nbsp;L'hypnose n'endort pas. Elle éveille à tout notre potentiel.&nbsp;»</p>
       <ul class="acc-card-items">
         <li>Hypnose ericksonienne et SAJECE</li>
         <li>Histoires métaphoriques et graines de changement</li>
@@ -382,14 +410,14 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
   <div class="acc-text">
     <p class="acc-label">Porte C · Les liens</p>
     <h2 class="acc-title">Coaching intégratif</h2>
-    <p class="acc-subtitle">"Je tiens. Mais je veux vivre autrement."</p>
+    <p class="acc-subtitle">«&nbsp;Je tiens. Mais je veux vivre autrement.&nbsp;»</p>
     <p class="acc-desc">Le coaching intégratif est un accompagnement profond qui relie le corps, le système nerveux, les mécanismes intérieurs et la vie concrète. Pour sortir durablement des schémas d'épuisement, de sur-adaptation et de survie relationnelle.</p>
-    <p class="acc-desc">Si tu te reconnais dans plusieurs portes, c'est ici que tout se relie : le corps, le subconscient et les liens, travaillés ensemble.</p>
-    <p class="acc-desc">Il s'adresse aux personnes hypersensibles, lucides, exigeantes, souvent en posture de responsabilité ou de leadership, qui sentent qu'elles ne peuvent plus avancer uniquement par effort ou contrôle. Beaucoup sont des profils atypiques : TDAH, haut potentiel, hypersensibilité, dys, spectre de l'autisme.</p>
+    <p class="acc-desc">Si tu te reconnais dans plusieurs portes, c'est ici que tout se relie&nbsp;: le corps, le subconscient et les liens, travaillés ensemble.</p>
+    <p class="acc-desc">Il s'adresse aux personnes hypersensibles, lucides, exigeantes, souvent en posture de responsabilité ou de leadership, qui sentent qu'elles ne peuvent plus avancer uniquement par effort ou contrôle. Beaucoup sont des profils atypiques&nbsp;: TDAH, haut potentiel, hypersensibilité, dys, spectre de l'autisme.</p>
   </div>
   <div class="acc-visual">
     <div class="acc-card">
-      <p class="acc-card-title">"Je travaille avec ce que tu me dis, et avec tout ce que ton système exprime."</p>
+      <p class="acc-card-title">«&nbsp;Je travaille avec ce que tu me dis, et avec tout ce que ton système exprime.&nbsp;»</p>
       <ul class="acc-card-items">
         <li>Corps, système nerveux, mécanismes intérieurs</li>
         <li>Lecture énergétique fine de ta structure</li>
@@ -408,7 +436,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
       <h2 class="coaching-desc-title">Tu tiens tout à l'extérieur.<br>Tu vis avec la peur de craquer à l'intérieur.</h2>
       <p class="coaching-desc-sub">Un accompagnement profond et sur mesure qui relie le corps, le système nerveux, les mécanismes intérieurs et la vie concrète. Pour sortir durablement des schémas d'épuisement, de sur-adaptation et de tension intérieure.</p>
       <p class="coaching-desc-sub">Je t'aide à comprendre ton fonctionnement, à apaiser ce qui est en surcharge et à réintégrer les parts de toi mises de côté pour tenir, performer ou protéger les autres.</p>
-    <p class="coaching-desc-sub">Entre vouloir se réaliser et devoir survivre, il existe un territoire souvent invisible : celui des tensions retenues, des émotions non digérées et des empreintes laissées par l'histoire. C'est précisément là que le coaching intégratif intervient.</p>
+    <p class="coaching-desc-sub">Entre vouloir se réaliser et devoir survivre, il existe un territoire souvent invisible&nbsp;: celui des tensions retenues, des émotions non digérées et des empreintes laissées par l'histoire. C'est précisément là que le coaching intégratif intervient.</p>
     </div>
 
     <div class="coaching-desc-cols">
@@ -416,7 +444,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
       <div class="coaching-desc-col">
         <h3 class="coaching-desc-col-title">Ce que ça change concrètement</h3>
         <ul class="coaching-desc-list">
-          <li>Désamorcer la peur de l'effondrement : craquer, replonger, perdre pied</li>
+          <li>Désamorcer la peur de l'effondrement&nbsp;: craquer, replonger, perdre pied</li>
           <li>Sortir de la survie relationnelle</li>
           <li>Faire équipe avec toi-même, sans culpabilité</li>
           <li>Apprendre à recevoir sans te sentir aussitôt en dette</li>
@@ -447,16 +475,16 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
         <p class="cadre-accent">Un cadre dans la durée, c'est ce qui fait que les changements tiennent.</p>
 
         <div class="cadre-rose">
-          <p class="cadre-titre rose">Et si tu te dis « j'ai déjà&nbsp;essayé… »</p>
-          <p>Thérapie, coaching, livres : tu as déjà beaucoup compris. Et pourtant, les mêmes schémas reviennent.</p>
+          <p class="cadre-titre rose">Et si tu te dis «&nbsp;j'ai déjà&nbsp;essayé…&nbsp;»</p>
+          <p>Thérapie, coaching, livres&nbsp;: tu as déjà beaucoup compris. Et pourtant, les mêmes schémas reviennent.</p>
           <p>Comprendre ouvre la porte. Le changement, lui, se joue dans le corps et le système nerveux. C'est là que je travaille.</p>
-          <p class="cadre-citation">Si l'envie de tout arrêter surgit en route, accueille-la : c'est la matière même du chemin.</p>
+          <p class="cadre-citation">Si l'envie de tout arrêter surgit en route, accueille-la&nbsp;: c'est la matière même du chemin.</p>
           <p class="cadre-fin">Le cadre est là pour ça. Il tient.</p>
         </div>
       </div>
       <div class="coaching-desc-cadre-cta">
-        <p class="coaching-desc-cadre-question">Tu veux savoir si cet accompagnement est fait pour toi ?</p>
-        <a href="https://tidycal.com/elodie-nirennold/appel-clarte-gratuit-coaching-integratif" target="_blank" class="btn-primary">👉🏽 Appel clarté gratuit · 45 min</a>
+        <p class="coaching-desc-cadre-question">Tu veux savoir si cet accompagnement est fait pour toi&nbsp;?</p>
+        <a href="https://tidycal.com/elodie-nirennold/appel-clarte-gratuit-coaching-integratif" target="_blank" class="btn-primary">Appel clarté gratuit · 45 min</a>
         <a href="https://tidycal.com/elodie-nirennold/seance-coaching-integratif" target="_blank" class="btn-primary-light">Réserver une séance</a>
       </div>
     </div>
@@ -468,7 +496,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
 
 
 <div class="page-cta">
-  <h2>Tu ne sais pas encore<br>par où commencer ?</h2>
+  <h2>Tu ne sais pas encore<br>par où commencer&nbsp;?</h2>
   <p>Écris-moi. On trouve ensemble le cadre le plus juste pour ta situation sans engagement.</p>
   <a href="mailto:contact@elodienirennold.com" class="btn-primary-light">Me contacter</a>
 </div>
@@ -476,11 +504,11 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
 <footer>
   <span class="footer-copy">© 2026 Elodie Nirennold · Levallois-Perret</span>
   <div class="footer-legal">
-    <a href="https://coccinellodie.github.io/elodienirennold.com/mentions-legales.html">Mentions légales</a>
+    <a href="mentions-legales.html">Mentions légales</a>
     <span class="footer-sep">·</span>
-    <a href="https://coccinellodie.github.io/elodienirennold.com/politique-de-confidentialite.html">Politique de confidentialité</a>
+    <a href="politique-de-confidentialite.html">Politique de confidentialité</a>
     <span class="footer-sep">·</span>
-    <a href="https://coccinellodie.github.io/elodienirennold.com/cgv.html">CGV</a>
+    <a href="cgv.html">CGV</a>
   </div>
 </footer>
 </body>

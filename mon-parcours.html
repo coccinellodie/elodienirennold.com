@@ -85,13 +85,23 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
   .timeline{grid-template-columns:80px 1px 1fr;}
   footer{padding:2rem;flex-direction:column;align-items:flex-start;}
 }
+
+/* ─── Finitions (audit design) ─── */
+@media(max-width:600px){
+  nav{padding:1.2rem 1.5rem!important}
+  .nav-logo{font-size:0.82rem;letter-spacing:0.16em;white-space:nowrap}
+  .nav-back{white-space:nowrap;letter-spacing:0.14em}
+}
+h1,h2,h3{text-wrap:balance}
+.parcours-intro{padding:4rem clamp(1.6rem,8vw,8rem) 1rem}
+@media(max-width:600px){.parcours-intro > div{font-size:0.98rem!important}}
 </style>
 </head>
 <body>
 
 <nav>
-  <a href="https://coccinellodie.github.io/elodienirennold.com/" class="nav-logo">Elodie Nirennold</a>
-  <a href="https://coccinellodie.github.io/elodienirennold.com/" class="nav-back">Retour</a>
+  <a href="./" class="nav-logo">Elodie Nirennold</a>
+  <a href="./" class="nav-back">Retour</a>
 </nav>
 
 
@@ -103,9 +113,9 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
   </div>
 </div>
 
-<section style="padding:4rem 8rem 1rem; background:var(--blanc);">
+<section class="parcours-intro" style="background:var(--blanc);">
   <div style="max-width:700px; margin:0 auto; color:var(--brun-fonce); line-height:1.8; font-family:'Jost',sans-serif; font-weight:300; font-size:1rem;">
-    <p style="margin-bottom:1.6rem;">Diplômée de masso-kinésithérapie en 2008, j'ai progressivement cherché à comprendre ce que la rééducation seule n'atteignait pas. L'ostéopathie m'a ouvert une approche plus holistique. Puis une question est revenue sans cesse : comment accompagner une personne dans sa globalité, sans séparer son corps de ses émotions, de son histoire ni de ses relations ?</p>
+    <p style="margin-bottom:1.6rem;">Diplômée de masso-kinésithérapie en 2008, j'ai progressivement cherché à comprendre ce que la rééducation seule n'atteignait pas. L'ostéopathie m'a ouvert une approche plus holistique. Puis une question est revenue sans cesse&nbsp;: comment accompagner une personne dans sa globalité, sans séparer son corps de ses émotions, de son histoire ni de ses relations&nbsp;?</p>
     <p style="margin-bottom:1.6rem;">C'est en cherchant un thérapeute pour mes propres insomnies, en 2012, que j'ai découvert l'hypnose. Elle a marqué un tournant, personnel autant que professionnel. Ce chemin m'a menée vers le coaching intégratif pour élargir mon regard et offrir un cadre de transformation encore plus profond et durable.</p>
     <p>Les formations qui suivent sont les étapes de ce chemin.</p>
   </div>
@@ -123,7 +133,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
       <div class="diplome-card">
         <span class="diplome-year">2008</span>
         <p class="diplome-title">Diplôme d'État de Masseur-Kinésithérapeute (DE)</p>
-        <p class="diplome-school">École d'Assas — Paris 15ème</p>
+        <p class="diplome-school">École d'Assas · Paris 15ème</p>
       </div>
       <div class="diplome-card">
         <span class="diplome-year">2014</span>
@@ -141,7 +151,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
     <div class="timeline-content">
       <h3>Coaching Pleine Confiance & Théorie Polyvagale</h3>
       <p class="school">Ludovic Leroux</p>
-      <h3 style="margin-top:1.2rem;">(R)ÉVOLUTION DH — Human Design</h3>
+      <h3 style="margin-top:1.2rem;">(R)ÉVOLUTION DH · Human Design</h3>
       <p class="school">Mélanie Mouchet</p>
     </div>
 
@@ -149,7 +159,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
     <div class="timeline-line"></div>
     <div class="timeline-content">
       <h3>Neuro-Somato-Quantique</h3>
-      <p class="school">NSQ — Joachim Roberfroid</p>
+      <p class="school">NSQ · Joachim Roberfroid</p>
       <h3 style="margin-top:1.2rem;">Scan Thérapeutique</h3>
       <p class="school">Laurent Marchand</p>
     </div>
@@ -157,7 +167,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
     <div class="timeline-year">2020</div>
     <div class="timeline-line"></div>
     <div class="timeline-content">
-      <h3>Méthode des 2 points — Résonance Quantique</h3>
+      <h3>Méthode des 2 points · Résonance Quantique</h3>
       <p class="school">Frauke Kaluzinski et JM Triplet</p>
       <h3 style="margin-top:1.2rem;">Communication Quantique Écriture</h3>
       <p class="school">Agathe Bourasset</p>
@@ -167,16 +177,16 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
     <div class="timeline-line"></div>
     <div class="timeline-content">
       <h3>Maître Praticien en Hypnose & Coaching SAJECE</h3>
-      <p class="school">Groupe SAJECE — Camille Griselin</p>
+      <p class="school">Groupe SAJECE · Camille Griselin</p>
       <h3 style="margin-top:1.2rem;">Approche Somato-émotionnelle en ostéopathie</h3>
-      <p class="school">CNFK — Roger Fiammetti</p>
+      <p class="school">CNFK · Roger Fiammetti</p>
     </div>
 
     <div class="timeline-year">2018</div>
     <div class="timeline-line"></div>
     <div class="timeline-content">
-      <h3>Thérapie Manuelle — Méthode Bounine</h3>
-      <p class="school">FMB — Nicolas Bounine</p>
+      <h3>Thérapie Manuelle · Méthode Bounine</h3>
+      <p class="school">FMB · Nicolas Bounine</p>
     </div>
 
     <div class="timeline-year">2017</div>
@@ -184,7 +194,7 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
     <div class="timeline-content">
       <h3>Maître Praticien en Hypnose Ericksonienne, Conversationnelle & PNL</h3>
       <p class="school">CICH</p>
-      <h3 style="margin-top:1.2rem;">Kinésiologie — Outils de base & Santé par le Toucher</h3>
+      <h3 style="margin-top:1.2rem;">Kinésiologie · Outils de base & Santé par le Toucher</h3>
       <p class="school">EKMA</p>
       <h3 style="margin-top:1.2rem;">1er et 2ème degrés en Soins Énergétiques Reiki</h3>
       <p class="school">Reiki France</p>
@@ -194,18 +204,18 @@ footer{background:var(--creme-fonce);padding:2.5rem 8rem;display:flex;justify-co
 </section>
 
 <div class="page-cta">
-  <h2>Tu sens que je suis<br>la bonne personne pour t'accompagner ?</h2>
+  <h2>Tu sens que je suis<br>la bonne personne pour t'accompagner&nbsp;?</h2>
   <a href="mailto:contact@elodienirennold.com" class="btn-primary">Écris-moi</a>
 </div>
 
 <footer>
   <span class="footer-copy">© 2026 Elodie Nirennold · Levallois-Perret</span>
   <div class="footer-legal">
-    <a href="https://coccinellodie.github.io/elodienirennold.com/mentions-legales.html">Mentions légales</a>
+    <a href="mentions-legales.html">Mentions légales</a>
     <span class="footer-sep">·</span>
-    <a href="https://coccinellodie.github.io/elodienirennold.com/politique-de-confidentialite.html">Politique de confidentialité</a>
+    <a href="politique-de-confidentialite.html">Politique de confidentialité</a>
     <span class="footer-sep">·</span>
-    <a href="https://coccinellodie.github.io/elodienirennold.com/cgv.html">CGV</a>
+    <a href="cgv.html">CGV</a>
   </div>
 </footer>
 </body>

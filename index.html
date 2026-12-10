@@ -1512,12 +1512,14 @@ footer::before {
   </div>
   <div class="mirror-right reveal reveal-delay-2">
     <div class="mirror-card">
+      <img class="mirror-fleurs" src="fleurs-ornement.webp" alt="" aria-hidden="true" decoding="async">
       <span class="mirror-quote-mark">“</span>
       <blockquote class="mirror-quote">
         Tu survis dans le lien&nbsp;?<br>Avec toi-même et avec les autres...<br>Notre travail commence là.
       </blockquote>
       <div class="mirror-cta">
         <p>Une émotion déborde et ta petite voix s'emballe&nbsp;?<br>Reçois mon outil pour la traverser.</p>
+        <p class="mirror-cta-note">C'est le premier élément que je donne lors d'un accompagnement en coaching intégratif.</p>
         <a href="https://programmes.elodienirennold.com/outil-resistance-acceptation" target="_blank">Recevoir l'outil offert</a>
       </div>
     </div>
@@ -1560,7 +1562,7 @@ footer::before {
     </div>
 
   </div>
-  <p class="piliers-sub reveal reveal-delay-2" style="text-align:center;max-width:620px;margin:3rem auto 0;font-style:italic;color:var(--brun);">Ces deux mécanismes s'entremêlent souvent. Et tous deux méritent d'être revisités et apaisés en douceur.</p>
+  <p class="piliers-sub reveal reveal-delay-2" style="text-align:center;max-width:620px;margin:3rem auto 0;font-style:italic;color:var(--brun);">Ces deux mécanismes s'entremêlent souvent.<br>Et tous deux méritent d'être revisités et apaisés en douceur.</p>
 </section>
 
 
@@ -2382,6 +2384,14 @@ h1,h2,h3{text-wrap:balance}
   .ig-grid > :nth-child(n+5){display:none}
   .footer-legal{flex-wrap:wrap;gap:0.6rem 1.4rem}
 }
+
+/* Ornement floral de l'encart « Tu survis dans le lien » */
+.mirror-card::before{display:none}
+.piliers-sub{text-wrap:balance}
+.mirror-fleurs{position:absolute;top:0;right:0;width:min(270px,48%);height:auto;z-index:-1;pointer-events:none}
+.mirror-cta .mirror-cta-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.05rem;line-height:1.5;opacity:.8;margin-top:0}
+.mirror-cta p:has(+ .mirror-cta-note){margin-bottom:0.7rem}
+@media(max-width:600px){.mirror-fleurs{width:170px}}
 </style>
 <a id="doctolib-btn" 
    href="https://www.doctolib.fr/osteopathe/levallois-perret/elodie-nirennold/booking?bookingFunnelSource=external_referral&utm_campaign=website-button&utm_source=elodie-nirennold-website-button&utm_medium=referral&utm_content=withoutpreview-blue-floating-bottom-right&utm_term=elodie-nirennold" 
